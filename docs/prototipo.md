@@ -61,5 +61,7 @@ La forma es razonable: cae rápido y luego se estabiliza. No está calibrada con
 - El hambre resta atención solo ese día y solo este curso, no en años anteriores.
 - El factor oculto pesa lo mismo en el hambre que en el cansancio.
 - Las notas se comparan en DT, no en puntos TIMSS.
+- El examen usa los mismos ejercicios que se practican. No mide si se aplican a problemas nuevos,
+  que es lo que el [estudio](objetivo.md) quiere evaluar.
 - No hay frustración ni motivación: no tienen una cifra fiable y añadirlas ahora permitiría
   ajustar cualquier resultado.

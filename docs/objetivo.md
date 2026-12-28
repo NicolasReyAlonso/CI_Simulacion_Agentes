@@ -7,10 +7,13 @@
 El estudio trata del **aprendizaje**. No busca qué sistema es mejor o peor, sino con cuál se aprende
 a mayor ritmo. Otros fines de la educación quedan fuera de la medida, no de la importancia.
 
+Aprender significa **saber aplicar lo aprendido a problemas nuevos**, no solo dominar los contenidos
+del curso.
+
 ## Propuesta de medida
 
-> **Aprendizaje retenido por curso:** lo que un alumno sabe de más al cabo de un curso y conserva
-> meses después, comparado con alumnos que partían del mismo nivel.
+> **Aprendizaje aplicado y retenido por curso:** cuánto mejora un alumno en un curso al resolver
+> problemas que no ha visto, medido meses después y comparado con alumnos que partían del mismo nivel.
 
 Tres cifras, sin mezclarlas:
 
@@ -23,8 +26,41 @@ Tres cifras, sin mezclarlas:
 **Quien abandona o queda excluido también cuenta.** Si no, un sistema mejoraría su media expulsando
 a quienes van peor.
 
-La pregunta científica queda así: *¿cuánto cambia el aprendizaje retenido por curso con la ley X
+La pregunta científica queda así: *¿cuánto cambia el aprendizaje aplicado y retenido por curso con la ley X
 frente a la ley Y, para quién y con qué margen de error?* «No se distingue» es una respuesta válida.
+
+## Qué implica medir la aplicación
+
+**1. El examen tiene que llevar problemas nuevos.** En las redes ocurre lo mismo que en IA: acertar
+los ejemplos de entrenamiento es memorizar; acertar ejemplos nuevos es generalizar. Con la misma
+cantidad de práctica ([`problemas_nuevos.py`](../prototipo/problemas_nuevos.py), modelo de juguete,
+error estándar de 1 o menos):
+
+| Forma de practicar | Aciertos en problemas ya practicados | Aciertos en problemas nuevos |
+|---|---|---|
+| Pocos problemas, con repaso | **89 %** | 68 % |
+| Problemas variados, con repaso | 72 % | **72 %** |
+
+Quien examine con los ejercicios de clase elegirá el método que peor enseña a aplicar. El
+[primer prototipo](prototipo.md) examinaba así: hay que cambiarlo.
+
+**2. Los contenidos no desaparecen: pasan a ser un paso intermedio.** En TIMSS 2019, la nota en
+«conocer» y en «razonar» van casi a la par entre 62 países (correlación de 0,98). No prueba que lo
+uno cause lo otro, y en parte van juntas porque salen del mismo examen, pero ningún país razona muy
+bien sabiendo poco.
+
+**3. En España no hay un problema especial de aplicación en Primaria.** TIMSS 2023, Matemáticas:
+conocer 500, aplicar 497, razonar 500 (error estándar de 2 a 3). La diferencia no es concluyente.
+
+**4. Variar no siempre ayuda.** [Un estudio de 2019 con personas adultas](https://link.springer.com/article/10.1007/s10648-019-09462-8)\*
+encontró que la variedad favorece a quien ya sabe y perjudica a quien empieza. Los agentes deberían
+poder reproducirlo.
+
+**Instrumentos:** PISA a los 15 años y, en 4.º de Primaria, la parte de razonamiento de TIMSS, que
+incluye situaciones poco familiares. Los contenidos (parte de «conocer») se miden aparte, como control.
+
+**Riesgo que hay que declarar:** esta definición se parece al enfoque por competencias de la LOMLOE.
+La LOE y la LOMCE también las incluían\*, pero conviene fijar la medida antes de ver resultados.
 
 ## Por qué medir lo que se conserva
 
@@ -58,6 +94,9 @@ medidas. Lo más parecido con datos públicos es seguir a una generación
 diferencia típica es de 14 puntos, así que **España avanza a un ritmo normal, pero ya parte por
 detrás a los 9–10 años**.
 
+Si en la segunda generación se usa solo la parte de razonamiento de TIMSS, España parte del puesto
+24 de 26 y avanza 4 puntos más de lo esperable: la conclusión no cambia.
+
 Límites: son muestras distintas de la misma generación, con pruebas distintas; TIMSS y PIRLS eligen
 por curso y PISA por edad; y la migración y las exclusiones cambian entre una y otra.
 
@@ -74,7 +113,8 @@ y en las oportunidades de practicar. Después, probar qué cambia si la velocida
 
 ## Por decidir
 
-1. ¿Aprender qué: contenidos del currículo (más cerca de TIMSS) o aplicarlos (más cerca de PISA)?
+1. ¿Cómo de nuevo es un problema «nuevo»? ¿El mismo tipo con otro contexto, o una situación que
+   exige combinar temas?
 2. ¿Cuánto tiempo después se mide lo que se conserva?
 3. ¿Qué materias entran primero?
 
