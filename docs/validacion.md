@@ -11,33 +11,36 @@ Una simulación puede acertar la media de PISA por casualidad. Por eso se compar
 
 ## 1. Niveles: datos de España ya calculados
 
-249 objetivos con su error estándar, calculados desde los microdatos oficiales. En matemáticas:
+350 objetivos con su error estándar, calculados desde los microdatos oficiales. En matemáticas:
 
-| Objetivo | PISA 2012 | PISA 2015 | PISA 2018 | PISA 2022 | TIMSS 2023 (4.º Primaria) |
-|---|---|---|---|---|---|
-| Media | 484,3 | 486,0 | 481,4 | 473,1 | 498,3 |
-| Desviación típica | 87,7 | 84,6 | 88,4 | 86,4 | 75,1 |
-| Varianza entre centros | 19,0 % | 13,8 % | 13,3 % | 16,9 % | 18,9 % |
-| Varianza explicada por el hogar | 15,8 % | 14,3 % | 12,3 % | 14,2 % | 16,7 % |
-| Brecha socioeconómica (cuartiles) | 89,9 | 83,0 | 80,6 | 86,3 | — |
-| Brecha de repetidores a igual ESCS | −86,6 | −81,3 | −88,5 | −81,5 | — |
-| Alumnado repetidor | 32,9 % | 31,7 % | 28,7 % | 21,7 % | — |
+| Objetivo | PISA 2012 | 2015 | 2018 | 2022 | 2025 | TIMSS 2023 (4.º Primaria) |
+|---|---|---|---|---|---|---|
+| Media | 484,3 | 486,0 | 481,4 | 473,1 | 457,4 | 498,3 |
+| Desviación típica | 87,7 | 84,6 | 88,4 | 86,4 | 86,9 | 75,1 |
+| Varianza entre centros | 19,0 % | 13,8 % | 13,3 % | 16,9 % | 14,8 % | 18,9 % |
+| Varianza explicada por el hogar | 15,8 % | 14,3 % | 12,3 % | 14,2 % | 10,8 % | 16,7 % |
+| Brecha socioeconómica (cuartiles) | 89,9 | 83,0 | 80,6 | 86,3 | 72,6 | — |
+| Brecha de repetidores a igual ESCS | −86,6 | −81,3 | −88,5 | −81,5 | −81,9 | — |
+| Alumnado repetidor | 32,9 % | 31,7 % | 28,7 % | 21,7 % | 22,0 % | — |
 
+El fichero incluye también lectura y ciencias, percentiles y brechas por sexo y origen.
 PISA y TIMSS usan escalas distintas: sus puntos no se pueden restar entre sí. «El hogar» es el
 índice ESCS en PISA y el de recursos para aprender en TIMSS.
 
-**Estados del agente.** TIMSS pregunta a cada alumno con qué frecuencia llega al colegio con
-hambre y cansado:
+**Estados del agente.** TIMSS 2023 (matemáticas) y PIRLS 2021 (lectura) preguntan a cada alumno
+de 4.º de Primaria con qué frecuencia llega al colegio con hambre y cansado. Nota media según la
+respuesta:
 
-| Frecuencia | Hambre: % | Hambre: media | Cansancio: % | Cansancio: media |
+| Frecuencia | Hambre: TIMSS | Hambre: PIRLS | Cansancio: TIMSS | Cansancio: PIRLS |
 |---|---|---|---|---|
-| Cada día | 20,2 | 483,7 | 21,6 | 483,1 |
-| Casi cada día | 15,4 | 495,8 | 19,8 | 508,2 |
-| A veces | 35,6 | 501,7 | 45,7 | 503,5 |
-| Nunca | 28,8 | 511,4 | 12,9 | 497,5 |
+| Cada día | 483,7 | 500,9 | 483,1 | 507,4 |
+| Casi cada día | 495,8 | 516,8 | 508,2 | 528,0 |
+| A veces | 501,7 | 528,7 | 503,5 | 526,6 |
+| Nunca | 511,4 | 535,8 | 497,5 | 518,3 |
 
-El hambre sigue una escalera; el cansancio, no: quienes nunca están cansados no son los mejores.
-Si los agentes reproducen las dos formas, es buena señal.
+El hambre sigue una escalera. El cansancio, no: quienes nunca están cansados no son los mejores.
+**Las dos formas se repiten en dos muestras, años y materias distintos**, así que son un buen
+objetivo para los agentes. En ambos estudios, el 20 % llega con hambre cada día.
 
 ## 2. Evolución
 
@@ -114,7 +117,8 @@ que publica la OCDE y que el CSV **no** incluye.
 
 **El modelo simple a batir es «todo sigue igual».** Para PISA 2025, repetir los datos de 2022
 falla por 16 puntos en matemáticas, 23 en lectura y 7 en ciencias. Si la simulación no mejora
-eso, su complejidad no aporta.
+eso, su complejidad no aporta. Entre 2022 y 2025 bajó la nota, se redujo la brecha socioeconómica
+y la repetición dejó de caer: el examen final exige acertar las tres cosas a la vez.
 
 **Fijar la escala una sola vez.** La red produce «conocimiento», no puntos PISA. Se convierte con
 una recta ajustada en los años de calibración y ya no se toca. Reajustarla cada año borraría la
@@ -125,7 +129,7 @@ evolución que se quiere medir.
 | Fase | Datos | Se puede ajustar el modelo |
 |---|---|---|
 | Calibrar | PISA 2012, 2015 y 2018 | Sí |
-| Validar | PISA 2022 y TIMSS 2023 | Solo para elegir entre versiones |
+| Validar | PISA 2022, TIMSS 2023 y PIRLS 2021 | Solo para elegir entre versiones |
 | Examen final | PISA 2025 | No: una sola vez, con el modelo congelado |
 
 Como el resultado de 2025 ya se conoce, conviene dejar en el repositorio la versión congelada y
@@ -138,16 +142,28 @@ las predicciones **antes** de comparar. Cada simulación debe repetirse con vari
 - **PISA 2025 excluyó al 7,9 % del alumnado.** La nota oficial avisa de un probable sesgo al alza.
 - **PISA 2025 aún no evalúa la LOMLOE completa.** Un alumno que no ha repetido cursó 8 años con la
   LOMCE y solo 2 con la LOMLOE.
-- **Faltan datos en los ficheros del INEE:** la lectura de 2018 no está, y España no pasó la
-  pregunta de PISA 2022 sobre no comer por falta de dinero.
+- **La lectura española de 2018** se publicó más tarde que el resto por respuestas anómalas.
+  Conviene darle menos peso.
+- **España no pasó** la pregunta de PISA 2022 sobre no comer por falta de dinero. El hambre solo
+  se conoce en Primaria.
+- **La brecha socioeconómica de 2025** puede no ser comparable con la de 2022: EsadeEcPol avisa de
+  que el índice ESCS está en revisión\*.
+- **El sexo en 2025** se codifica como «chico» y «chica u otro».
 - **PISA 2015** usa la muestra ampliada por comunidades. Las medias difieren hasta 1 punto de las
   publicadas.
 - **La varianza entre centros** se calcula con un método sencillo y puede diferir algo de la OCDE.
 
 ## Repetir los cálculos
 
-1. Descargar los ficheros SPSS del INEE de [PISA](https://www.educacionfpydeportes.gob.es/inee/bases-datos/evaluaciones-internacionales/pisa.html)
-   (2022, 2018 y el conjunto 2000–2015) y [TIMSS 2023](https://www.educacionfpydeportes.gob.es/inee/bases-datos/evaluaciones-internacionales/timss.html).
+1. Descargar los ficheros SPSS:
+
+| Fuente | Ficheros |
+|---|---|
+| [INEE, PISA](https://www.educacionfpydeportes.gob.es/inee/bases-datos/evaluaciones-internacionales/pisa.html) | PISA 2022 y el conjunto 2000–2015 |
+| [INEE, TIMSS](https://www.educacionfpydeportes.gob.es/inee/bases-datos/evaluaciones-internacionales/timss.html) | TIMSS 2023 |
+| [OCDE](https://webfs.oecd.org/pisa2022/index.html) | `CY09_MS_STU_PUF.zip` (2025, 1 GB) y `SPSS_STU_QQQ.zip` de la carpeta `pisa2018` (0,5 GB) |
+| [IEA, PIRLS 2021](https://pirls2021.org/data/) | `P21_Data_SPSS.zip` (0,3 GB) |
+
 2. Descomprimirlos en `microdatos/` (Git la ignora).
 3. Ejecutar:
 
@@ -156,8 +172,9 @@ pip install numpy pandas pyreadstat
 python analisis/objetivos_validacion.py microdatos
 ```
 
-Tarda unos 20 segundos. Comprobado contra cifras oficiales: medias de 2022 (473, 474 y 485),
-brecha socioeconómica (86), repetidores (21,7 %) y medias de TIMSS 2023 (498 y 504).
+Tarda unos 30 segundos. Comprobado contra cifras oficiales: medias de PISA 2022 (473, 474 y 485)
+y 2025 (457, 451 y 477), brecha socioeconómica (86 en 2022 y 71 en ciencias en 2025), repetidores
+de 2022 (21,7 %), TIMSS 2023 (498 y 504) y PIRLS 2021 (521).
 
 La tasa de idoneidad sale de las tablas C2.1 del Ministerio
 ([2022-23](https://www.educacionfpydeportes.gob.es/dam/jcr:7bf2fab6-bf95-4327-aa71-d1ed4dfddb24/c2.pdf) y

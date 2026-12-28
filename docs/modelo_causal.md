@@ -161,8 +161,8 @@ transmiten de un día a otro.
 
 | Factor | Actúa sobre | Valor de partida | Evidencia | Fuente |
 |---|---|---|---|---|
-| Hambre: frecuencia | — | Llega con hambre cada día el 20,2 %; casi cada día, el 15,4 % | Dato descriptivo | Cálculo propio, TIMSS 2023 (4.º de Primaria) |
-| Hambre: efecto | Atención | Entre 0 y 0,1 DT (experimentos). La diferencia observada es mayor: −20,9 puntos (−0,28 DT) entre «cada día» y «nunca», a iguales recursos en casa | Causal el rango; asociación la diferencia | [Desayuno en clase](https://www.nber.org/papers/w17720), [experimento USDA](https://www.nber.org/papers/w20308) y cálculo propio |
+| Hambre: frecuencia | — | Llega con hambre cada día el 20,2 %; casi cada día, el 15,4 % | Dato descriptivo | Cálculo propio, TIMSS 2023 (4.º de Primaria); PIRLS 2021 da casi lo mismo |
+| Hambre: efecto | Atención | Entre 0 y 0,1 DT (experimentos). La diferencia observada es mayor: −0,28 DT en matemáticas y −0,44 DT en lectura entre «cada día» y «nunca», a iguales recursos en casa | Causal el rango; asociación la diferencia | [Desayuno en clase](https://www.nber.org/papers/w17720), [experimento USDA](https://www.nber.org/papers/w20308) y cálculo propio |
 | Cansancio | Atención | Cada día: 21,6 %. Diferencia con «nunca»: −11,1 puntos | Asociación | Cálculo propio, TIMSS 2023 |
 | Hora de entrada | Sueño y ánimo | Más tarde: más sueño y mejor ánimo | Asociación | [Metaanálisis](https://pmc.ncbi.nlm.nih.gov/articles/PMC9665092/) |
 | Motivación: evolución | Atención | −0,108 DT en 1,65 años, unas −0,065 al año | Longitudinal | [Scherrer y Preckel, 2019](https://doi.org/10.3102/0034654318819127)\* |
@@ -198,7 +198,7 @@ transmiten de un día a otro.
 
 | Parámetro | Valor de partida | Evidencia | Fuente |
 |---|---|---|---|
-| Alumnado de 15 años que ha repetido | 32,9 % (2012), 31,7 % (2015), 28,7 % (2018), 21,7 % (2022) | Dato descriptivo | Cálculo propio, PISA |
+| Alumnado de 15 años que ha repetido | 32,9 % (2012), 31,7 % (2015), 28,7 % (2018), 21,7 % (2022), 22,0 % (2025) | Dato descriptivo | Cálculo propio, PISA |
 | Diferencia con el resto | −98,6 puntos; −81,5 a igual ESCS | Asociación: repiten quienes ya iban peor | Cálculo propio, PISA 2022 |
 | Efecto de repetir | **Discutido:** de casi nulo a muy negativo según el estudio. Probar ambos extremos | Causal, sin consenso | Metaanálisis de Goos et al., 2021\* |
 
@@ -210,7 +210,7 @@ transmiten de un día a otro.
    el modelo debe *reproducir*: si se introducen a mano, el acierto no demuestra nada.
 
 El hambre lo ilustra bien. Los experimentos dan entre 0 y 0,1 DT, y los datos españoles muestran
-0,28. Un buen modelo recibe un efecto pequeño y genera solo la diferencia grande, porque el
+entre 0,28 y 0,44. Un buen modelo recibe un efecto pequeño y genera solo la diferencia grande, porque el
 hambre se acumula en hogares con otros problemas.
 
 La mayoría de los efectos causales son de EE. UU., así que trasladarlos a España es un supuesto.

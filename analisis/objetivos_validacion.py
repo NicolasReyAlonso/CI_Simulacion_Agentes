@@ -3,12 +3,13 @@
 Uso:  python analisis/objetivos_validacion.py CARPETA_MICRODATOS
 Salida: datos/objetivos_validacion.csv (valor y error estándar de cada objetivo)
 
-La carpeta debe contener, descomprimidos, los ficheros SPSS que publica el INEE:
-  https://www.educacionfpydeportes.gob.es/inee/bases-datos/evaluaciones-internacionales/pisa.html
-  https://www.educacionfpydeportes.gob.es/inee/bases-datos/evaluaciones-internacionales/timss.html
+La carpeta debe contener, descomprimidos, los ficheros SPSS oficiales (enlaces en
+docs/validacion.md): INEE para PISA 2012-2015, PISA 2022 y TIMSS 2023; OCDE para PISA 2018
+y 2025; IEA para PIRLS 2021.
 
 Método: cada estadístico se calcula con todos los valores plausibles y con los pesos
-replicados (PISA: BRR con Fay 0,5; TIMSS: jackknife, dos réplicas por zona). El error estándar
+replicados (PISA: BRR con Fay 0,5; TIMSS y PIRLS: jackknife, dos
+réplicas por zona). El error estándar
 combina el error de muestreo y el de imputación.
 """
 import csv
@@ -26,13 +27,29 @@ SALIDA = Path(__file__).resolve().parent.parent / "datos" / "objetivos_validacio
 MATERIAS = {"matematicas": "MATH", "lectura": "READ", "ciencias": "SCIE"}
 NIVEL2 = {"matematicas": 420.07, "lectura": 407.47, "ciencias": 409.54}
 
-# (año, patrón de fichero, prefijo, nº de valores plausibles, peso replicado, centro, sexo, valor "chica")
+# (año, patrón de fichero, prefijo, nº de valores plausibles, peso replicado, centro, sexo)
+# En 2025 España solo publica MALE: 0 = chica u otro, 1 = chico. Antes: 1 = chica, 2 = chico.
 PISA = [
     (2012, "ESP_PISA00*.sav", "P12_", 5, "W_FSTR", "SCHOOLID_PISA", "ST04Q01"),
     (2015, "ESP_PISA00*.sav", "P15_", 10, "W_FSTURWT", "CNTSCHID", "ST004D01T"),
-    (2018, "ESP_*PISA2018.sav", "", 10, "W_FSTURWT", "CNTSCHID", "ST004D01T"),
+    (2018, "CY07_MSU_STU_QQQ.sav", "", 10, "W_FSTURWT", "CNTSCHID", "ST004D01T"),
     (2022, "PISA2022_Estudiantes*.sav", "", 10, "W_FSTURWT", "CNTSCHID", "ST004D01T"),
+    (2025, "CY09_MS_STU_PUF.sav", "", 10, "W_FSTURWT", "CNTSCHID", "MALE"),
 ]
+INTERNACIONALES = (2018, 2025)  # traen todos los países: hay que quedarse con España
+# Estudios de la IEA en 4.º de Primaria
+IEA = {
+    "TIMSS 2023": dict(
+        patron="ESP_Al_Fa_Es_TIMSS2023.sav", hambre="ASBG09B", cansancio="ASBG09A",
+        pv={"matematicas": "ASMMAT", "ciencias": "ASSSCI"},
+        indices={"confianza_en_la_materia": "ASBGSCM", "gusto_por_la_materia": "ASBGSLM",
+                 "ausencia_de_acoso": "ASBGSB", "orden_en_clase": "ASBGDML"}),
+    "PIRLS 2021": dict(
+        patron="ASGESPR5.sav", hambre="ASBG07B", cansancio="ASBG07A",
+        pv={"lectura": "ASRREA"},
+        indices={"confianza_en_la_materia": "ASBGSCR", "gusto_por_la_materia": "ASBGSLR",
+                 "ausencia_de_acoso": "ASBGSB", "orden_en_clase": "ASBGDRL"}),
+}
 # Estados del alumno en PISA 2022: índices continuos (se estandarizan).
 # España no pasó la pregunta de hambre por falta de dinero (ST258), así que no está aquí.
 INDICES_2022 = {
@@ -148,7 +165,15 @@ def pisa(args):
     cols += [f"{pre}{rep}{i}" for i in range(1, 81)] + sum(pv.values(), [])
     if anio == 2022:
         cols += list(INDICES_2022.values()) + ["ST294Q01JA", "SKIPPING", "TARDYSD"]
-    d, _ = pyreadstat.read_sav(fichero, usecols=cols)
+    tramo = {}
+    if anio in INTERNACIONALES:
+        pais, _ = pyreadstat.read_sav(fichero, usecols=["CNT"])
+        filas_es = np.flatnonzero(pais["CNT"] == "ESP")
+        tramo = dict(row_offset=int(filas_es[0]), row_limit=int(np.ptp(filas_es)) + 1)
+        cols.append("CNT")
+    d, _ = pyreadstat.read_sav(fichero, usecols=cols, **tramo)
+    if anio in INTERNACIONALES:
+        d = d[d["CNT"] == "ESP"]
     d = d[d[pre + "W_FSTUWT"] > 0]
     w = d[[pre + "W_FSTUWT"] + [f"{pre}{rep}{i}" for i in range(1, 81)]].to_numpy(float)
     filas = []
@@ -162,7 +187,8 @@ def pisa(args):
     escs = np.where(np.abs(escs) < 20, escs, np.nan)
     repite = d[pre + "REPEAT"].to_numpy(float)
     repite = np.where(np.isin(repite, (0, 1)), repite, np.nan)
-    chica = np.where(np.isin(d[pre + sexo], (1, 2)), d[pre + sexo] == 1, np.nan).astype(float)
+    es_chica, es_chico = (0, 1) if sexo == "MALE" else (1, 2)
+    chica = np.where(np.isin(d[pre + sexo], (es_chica, es_chico)), d[pre + sexo] == es_chica, np.nan)
     inmig = d[pre + "IMMIG"].to_numpy(float)
     inmig = np.where(np.isin(inmig, (1, 2, 3)), inmig > 1, np.nan)
     ce, cr, ci = ~np.isnan(escs), ~np.isnan(repite), ~np.isnan(inmig)
@@ -172,9 +198,6 @@ def pisa(args):
     anota("alumnado_repetidor", "-", "%", lambda y, p: 100 * media(y, p), repite[:, None], cr)
     for materia, columnas in pv.items():
         y = d[columnas].to_numpy(float)
-        if np.isnan(y).all():  # la lectura de 2018 no viene en el fichero del INEE
-            print(f"Aviso: PISA {anio} no trae datos de {materia}; se omite")
-            continue
         anota("media", materia, "puntos", media, y)
         anota("desviacion_tipica", materia, "puntos", desviacion, y)
         for q in (10, 25, 50, 75, 90):
@@ -222,13 +245,15 @@ def pisa(args):
     return filas
 
 
-# --- TIMSS 2023 (4.º de Primaria) --------------------------------------------------------
+# --- TIMSS y PIRLS (4.º de Primaria) -------------------------------------------------------
 
-def timss(carpeta):
-    pv = {"matematicas": [f"ASMMAT0{i}" for i in range(1, 6)], "ciencias": [f"ASSSCI0{i}" for i in range(1, 6)]}
-    cols = ["TOTWGT", "JKZONE", "JKREP", "IDSCHOOL", "ITSEX", "ASBGHRL", "ASBG09A", "ASBG09B",
-            "ASBGSCM", "ASBGSLM", "ASBGSB", "ASBGDML"] + sum(pv.values(), [])
-    d, _ = pyreadstat.read_sav(buscar(carpeta, "ESP_Al_Fa_Es_TIMSS2023.sav"), usecols=cols)
+def iea(args):
+    carpeta, estudio = args
+    cfg = IEA[estudio]
+    pv = {m: [f"{raiz}0{i}" for i in range(1, 6)] for m, raiz in cfg["pv"].items()}
+    cols = ["TOTWGT", "JKZONE", "JKREP", "IDSCHOOL", "ITSEX", "ASBGHRL", cfg["hambre"], cfg["cansancio"]]
+    cols += list(cfg["indices"].values()) + sum(pv.values(), [])
+    d, _ = pyreadstat.read_sav(buscar(carpeta, cfg["patron"]), usecols=cols)
     base, zona, jrep = (d[c].to_numpy(float) for c in ("TOTWGT", "JKZONE", "JKREP"))
     w = [base]
     for z in np.unique(zona):
@@ -240,7 +265,7 @@ def timss(carpeta):
     def anota(nombre, materia, unidad, f, y, mascara=None):
         s = np.ones(len(y), bool) if mascara is None else mascara
         valor, ee = estimar(f, y[s], w[s], 0.5)
-        filas.append(("TIMSS 2023", "4.º Primaria", materia, nombre, unidad, valor, ee, int(s.sum())))
+        filas.append((estudio, "4.º Primaria", materia, nombre, unidad, valor, ee, int(s.sum())))
 
     def limpia(col, maximo=100):
         x = d[col].to_numpy(float)
@@ -259,24 +284,24 @@ def timss(carpeta):
         anota("varianza_explicada_por_recursos_del_hogar", materia, "%", r2(hogar[ch]), y, ch)
         anota("brecha_chicas_menos_chicos", materia, "puntos", brecha(chica), y)
 
-    y = d[pv["matematicas"]].to_numpy(float)
-    for estado, col in (("hambre", "ASBG09B"), ("cansancio", "ASBG09A")):
-        x = limpia(col, 5)
+    principal = next(iter(pv))
+    y = d[pv[principal]].to_numpy(float)
+    for estado in ("hambre", "cansancio"):
+        x = limpia(cfg[estado], 5)
         for codigo, etiqueta in ((1, "cada_dia"), (2, "casi_cada_dia"), (3, "a_veces"), (4, "nunca")):
             s = ~np.isnan(x)
             g = (x == codigo).astype(float)
             anota(f"prevalencia_{estado}_{etiqueta}", "-", "%", lambda v, p: 100 * media(v, p), g[:, None], s)
-            anota(f"media_{estado}_{etiqueta}", "matematicas", "puntos", media, y, g == 1)
+            anota(f"media_{estado}_{etiqueta}", principal, "puntos", media, y, g == 1)
         s = np.isin(x, (1, 4)) & ch
-        anota(f"brecha_{estado}_cada_dia_vs_nunca_a_igual_hogar", "matematicas", "puntos",
+        anota(f"brecha_{estado}_cada_dia_vs_nunca_a_igual_hogar", principal, "puntos",
               coeficiente(np.column_stack([x == 1, hogar])[s].astype(float)), y, s)
-    for nombre, col in (("confianza_en_matematicas", "ASBGSCM"), ("gusto_por_las_matematicas", "ASBGSLM"),
-                        ("ausencia_de_acoso", "ASBGSB"), ("orden_en_clase", "ASBGDML")):
+    for nombre, col in cfg["indices"].items():
         x = limpia(col)
         s = ~np.isnan(x) & ch
         z = np.full(len(x), np.nan)
         z[s] = estandarizar(x[s], base[s])
-        anota(f"{nombre}_por_1_DT_a_igual_hogar", "matematicas", "puntos",
+        anota(f"{nombre}_por_1_DT_a_igual_hogar", principal, "puntos",
               coeficiente(np.column_stack([z, hogar])[s]), y, s)
     return filas
 
@@ -286,8 +311,9 @@ def main():
         sys.exit(__doc__)
     carpeta = sys.argv[1]
     with ProcessPoolExecutor() as ex:
-        t = ex.submit(timss, carpeta)
-        filas = [f for bloque in ex.map(pisa, [(carpeta, c) for c in PISA]) for f in bloque] + t.result()
+        primaria = ex.map(iea, [(carpeta, e) for e in IEA])
+        secundaria = ex.map(pisa, [(carpeta, c) for c in PISA])
+        filas = [f for bloque in (*secundaria, *primaria) for f in bloque]
     with open(SALIDA, "w", newline="", encoding="utf-8") as fh:
         esc = csv.writer(fh)
         esc.writerow(["estudio", "poblacion", "materia", "objetivo", "unidad", "valor", "error_estandar", "n"])
