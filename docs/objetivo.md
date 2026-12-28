@@ -13,6 +13,8 @@ del curso.
 Se miden problemas **cercanos** (del mismo tipo, con otro contexto) e **intermedios** (combinan varios
 temas). Los lejanos quedan fuera: sería difícil atribuirlos a una ley.
 
+La primera materia es la **lectura**, para poder predecir [PIRLS 2026](ley.md) antes de que se publique.
+
 ## Propuesta de medida
 
 > **Aprendizaje aplicado y retenido por curso:** cuánto mejora un alumno en un curso al resolver
@@ -117,7 +119,6 @@ y en las oportunidades de practicar. Después, probar qué cambia si la velocida
 
 ## Por decidir
 
-1. ¿Cuánto tiempo después se mide lo que se conserva?
-2. ¿Qué materias entran primero?
+- ¿Cuánto tiempo después se mide lo que se conserva?
 
 \* Visto solo en el resumen de un buscador.

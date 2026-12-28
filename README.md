@@ -3,6 +3,8 @@
 Simulación con agentes para evaluar leyes educativas y metodologías con base científica.
 Proyecto universitario, sin fines comerciales.
 
+**Empieza por el [diario del proyecto](docs/diario.md):** qué se ha hecho, qué se ha decidido y qué falta.
+
 - [Modelo causal y parámetros](docs/modelo_causal.md): qué influye en el aprendizaje, cuánto y con qué evidencia.
 - [Validación](docs/validacion.md): con qué datos reales se compara la simulación y cómo se mide el error.
 - [Qué evalúa este estudio](docs/objetivo.md): aplicar lo aprendido a problemas nuevos, y cómo medirlo (borrador a debate).

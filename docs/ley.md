@@ -26,6 +26,7 @@ La LOMCE y la LOMLOE no la sustituyen: la modifican. Se han comparado la versió
 |---|---|---|
 | Pasar de curso en la ESO | Con 3 suspensos se repite, o con 2 si son Lengua y Matemáticas a la vez. Hay excepciones | Con 1 o 2 suspensos se pasa siempre. Con 3 o más decide el equipo docente |
 | Límite de repeticiones | Una en Primaria y dos en la ESO | Una en Primaria y dos en toda la enseñanza obligatoria, con carácter excepcional |
+| Recuperar suspensos | Prueba extraordinaria (artículo 28) | Una sola evaluación, a final de curso ([decreto de la ESO](https://www.boe.es/buscar/act.php?id=BOE-A-2022-4975)) |
 | Pruebas externas | 3.º y 6.º de Primaria y 4.º de ESO | 4.º de Primaria y 2.º de ESO, solo de diagnóstico |
 | Itinerarios | Dos tipos de Matemáticas desde 3.º de ESO y dos vías en 4.º | Dos opciones de Matemáticas solo en 4.º |
 | Currículo | Estándares de aprendizaje evaluables | Competencias específicas y saberes básicos |
@@ -77,7 +78,7 @@ PISA 2025 ([`comunidades.py`](../analisis/comunidades.py)):
 
 ## 5. Quién ha estudiado con cada ley
 
-Cursos completados por un alumno que no ha repetido, según los calendarios del BOE:
+Cursos con cada **currículo** de un alumno que no ha repetido, según los calendarios del BOE:
 
 | Prueba | LOE | LOMCE | LOMLOE |
 |---|---|---|---|
@@ -87,6 +88,9 @@ Cursos completados por un alumno que no ha repetido, según los calendarios del 
 | PISA 2025 | 0 | 8 | 2 |
 | TIMSS 2019, PIRLS 2021 y TIMSS 2023 (4.º de Primaria) | 0 | 4 | 0 |
 | **PIRLS 2026** (4.º de Primaria) | 0 | 0 | **4** |
+
+**Las reglas para pasar de curso llegaron antes que el currículo:** desde 2021-22, en todos los cursos.
+Quienes hicieron PISA 2025 pasaron toda la ESO con ellas.
 
 **PIRLS 2026 es la primera prueba con alumnado que solo conoce el currículo de la LOMLOE.** Se hizo
 [entre abril y mayo de 2026](https://www.educacionfpydeportes.gob.es/inee/evaluaciones-internacionales/pirls/pirls-2026.html)
@@ -117,3 +121,36 @@ Faltan dos parámetros que la ley no fija y pueden pesar más que ella:
 1. **Cumplimiento:** qué parte del profesorado cambia de verdad su forma de dar clase. No tengo ninguna
    cifra; es la mayor incógnita.
 2. **Comunidad autónoma:** cada una completa la ley a su manera.
+
+## 7. ¿Se pasa de curso con más facilidad?
+
+Varios docentes del entorno del proyecto no coinciden: unos dicen que ahora es muy difícil suspender o
+hacer repetir; otros, que apenas notan diferencia. Se ha contrastado con la
+[estadística del Ministerio](https://www.educacionfpydeportes.gob.es/servicios-al-ciudadano/estadisticas/no-universitaria/alumnado/resultados.html)
+([`promocion.py`](../analisis/promocion.py)). Media de los cuatro cursos de la ESO:
+
+| | 2016-19 | 2022-25 |
+|---|---|---|
+| Pasa con todo aprobado | 63,5 % | 63,0 % |
+| Pasa con algún suspenso | 23,5 % | 27,6 % |
+| No pasa | 13,0 % | 9,5 % |
+
+- **Lo que cambia es la consecuencia del suspenso.** Suspende algo la misma parte del alumnado (37 %), pero
+  antes pasaba el 64 % de ellos y ahora el 74 %.
+- **En una clase de 25 son 2,4 alumnos que no pasan en vez de 3,2.** Menos de uno por clase.
+- **Depende de dónde se trabaje.** El porcentaje que pasa sube 4,3 puntos en la pública, 2,2 en la concertada y
+  0,7 en la privada sin concierto. Por comunidades, 0,1 en Navarra y más de 4 en Andalucía, Extremadura o la
+  Comunitat Valenciana.
+- **En Cataluña** el alumnado con todo aprobado baja 8 puntos y el que pasa con suspensos sube 11.
+
+**No se puede atribuir todo a la ley:**
+
+- El porcentaje que pasa ya subía antes, casi medio punto al año desde 2011. Siguiendo esa recta tocaba un
+  90,1 % y ha sido un 90,5 %.
+- Lo que sí se rompe es *cómo* se pasa: con la tendencia anterior tocaba un 22 % con suspensos, y es un 28 %.
+- Al desaparecer la prueba extraordinaria, quien antes recuperaba en ella ahora puede contar como «pasa con
+  suspensos». Los datos no separan las dos cosas, ni dicen si hay más presión para aprobar.
+
+**¿Bajó más PISA donde más subió pasar de curso?** No se ve. La relación con el cambio de 2018 a 2025 es de
++0,45 en Matemáticas y +0,18 en lectura, y ninguna se distingue de cero. Con 17 comunidades no se puede afirmar
+que no exista.
