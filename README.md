@@ -11,5 +11,6 @@ Proyecto universitario, sin fines comerciales.
 - [Qué influye la ley](docs/ley.md): qué decide, qué no, y qué cambia de la LOMCE a la LOMLOE.
 - [¿Mejoran los indicadores sin que mejore el aprendizaje?](docs/indicadores_criticos.md): análisis crítico con datos de España.
 - [Prototipo de prueba](docs/prototipo.md): primera simulación mínima, con hambre, cansancio y una red por alumno.
+- [Experimento: ¿pasar con lagunas o repetir?](docs/pasar_o_repetir.md): primera regla legal simulada.
 - [`datos/`](datos): valores reales de España que el modelo debe reproducir.
 - [`analisis/`](analisis): scripts que calculan esos valores y los del análisis crítico desde los microdatos oficiales.
