@@ -31,7 +31,8 @@ En desviaciones típicas (DT). Entre paréntesis, el error estándar entre 10 re
    esfuerzo: suspender ya les parece motivo suficiente para estudiar.
 
 **Es un máximo.** Se atribuye a la ley toda la bajada de la repetición entre PISA 2018 y 2025, aunque
-[ya bajaba antes](ley.md#7-se-pasa-de-curso-con-más-facilidad).
+[la bajada entra en lo que cabía esperar de la tendencia](trabajo/3_norma.md#34-qué-parte-se-debe-a-la-norma). Además, quienes hicieron PISA 2018
+pasaron 1.º y 2.º con la regla de la LOE, muy parecida a la de la LOMCE: «antes» significa las dos.
 
 ### El choque con Brasil
 

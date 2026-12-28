@@ -25,6 +25,7 @@ La LOMCE y la LOMLOE no la sustituyen: la modifican. Se han comparado la versió
 | Regla | LOMCE | LOMLOE |
 |---|---|---|
 | Pasar de curso en la ESO | Con 3 suspensos se repite, o con 2 si son Lengua y Matemáticas a la vez. Hay excepciones | Con 1 o 2 suspensos se pasa siempre. Con 3 o más decide el equipo docente |
+| Condiciones para pasar con 3 suspensos | Las mismas que ahora, pero como **excepción** | Son el **criterio general**, y sin número máximo |
 | Límite de repeticiones | Una en Primaria y dos en la ESO | Una en Primaria y dos en toda la enseñanza obligatoria, con carácter excepcional |
 | Recuperar suspensos | Prueba extraordinaria (artículo 28) | Una sola evaluación, a final de curso ([decreto de la ESO](https://www.boe.es/buscar/act.php?id=BOE-A-2022-4975)) |
 | Pruebas externas | 3.º y 6.º de Primaria y 4.º de ESO | 4.º de Primaria y 2.º de ESO, solo de diagnóstico |
@@ -142,6 +143,9 @@ hacer repetir; otros, que apenas notan diferencia. Se ha contrastado con la
   0,7 en la privada sin concierto. Por comunidades, 0,1 en Navarra y más de 4 en Andalucía, Extremadura o la
   Comunitat Valenciana.
 - **En Cataluña** el alumnado con todo aprobado baja 8 puntos y el que pasa con suspensos sube 11.
+
+Las cifras son de los cuatro cursos. El [apartado 3 del trabajo](trabajo/3_norma.md) usa solo de 1.º a 3.º, porque en 4.º se
+decide el título: allí, de quienes suspenden algo pasaba el 67 % y ahora el 77 %.
 
 **No se puede atribuir todo a la ley:**
 

@@ -15,7 +15,7 @@ uno de cada diez alumnos y ellos ganan en unos contenidos buena parte de lo que 
 |---|---|---|---|
 | 1. Introducción | Los indicadores mejoran y PISA baja. Por qué estudiar una sola norma | [Indicadores](indicadores_criticos.md), [objetivo](objetivo.md) | 10 % |
 | 2. Estado del arte | Agentes en educación. Qué se sabe de repetir curso | [Estudios](pasar_o_repetir.md#qué-dicen-los-estudios) | 15 % |
-| 3. La norma | Qué cambia de la LOMCE a la LOMLOE, con datos | [La ley](ley.md) | 10 % |
+| 3. La norma | Qué cambia de la LOMCE a la LOMLOE, con datos | **[Borrador escrito](trabajo/3_norma.md)** | 10 % |
 | **4. Los agentes** | Autonomía, reactividad, proactividad y capacidad social. Arquitectura híbrida y aprendizaje | **[Borrador escrito](trabajo/4_agentes.md)** | **30 %** |
 | 5. Resultados | Efecto en la media, en los afectados y en el resto. Con y sin iniciativa | [Resultado](pasar_o_repetir.md#resultado) | 10 % |
 | 6. Validación | En qué acierta y en qué falla frente a PISA | [Comparación](pasar_o_repetir.md#se-parece-a-la-realidad) | 10 % |

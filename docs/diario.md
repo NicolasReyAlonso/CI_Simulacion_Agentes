@@ -39,7 +39,8 @@ comprobarlo con datos reales. Trabajo universitario, en Python, sin fines comerc
 10. **[Índice del trabajo](trabajo.md).**
 11. **[Los agentes](agentes.md).** Alumnos y docentes planifican, reaccionan, aprenden y se relacionan. La asignatura valora
     eso, no el código.
-12. **[Borrador del apartado 4, «Los agentes»](trabajo/4_agentes.md).** Primer apartado escrito.
+12. **[Borrador del apartado 4, «Los agentes»](trabajo/4_agentes.md).** Primer apartado escrito. Pendiente de revisión.
+13. **[Borrador del apartado 3, «La norma»](trabajo/3_norma.md).** Con las tres versiones de la regla y una figura.
 
 ## Qué se ha aprendido
 
@@ -55,6 +56,8 @@ comprobarlo con datos reales. Trabajo universitario, en Python, sin fines comerc
   efecto que se midió en Brasil.
 - **La iniciativa hace más creíbles las decisiones, pero no acerca el modelo a PISA en todo.**
 - **El docente con iniciativa ayuda a quien peor empieza** (unos 3 puntos PISA) sin perjudicar de forma apreciable al resto.
+- **Con la LOMLOE, lo que era la excepción pasa a ser la regla.** Las condiciones para pasar con tres suspensos ya existían.
+- **La repetición bajó más o menos lo que marcaba la tendencia.** Lo que rompe la tendencia es pasar con suspensos.
 - **Las dos leyes exigen refuerzo a quien pasa con suspensos.** Con la norma nueva hay más alumnos para las mismas plazas.
 - **Los centros no deciden de forma muy distinta quién repite:** del centro depende un 6,6 % en 2018 y un 3,0 % en 2025.
 - **A igual nota en PISA, repite más quien tiene menos recursos en casa:** 11 puntos más en 2018 y 6 en 2025.
@@ -80,7 +83,7 @@ El trabajo se entrega **antes del 5 de enero de 2027**. El alcance está confirm
 |---|---|
 | 28–29 de diciembre | Pregunta e índice: **hecho**. Falta revisar los requisitos de la asignatura |
 | 30–31 de diciembre | Hogar, motivación, cansancio y comparación con PISA: **hecho**. Falta la predicción de PIRLS 2026 |
-| 1–2 de enero | Escribir: **apartado 4 en borrador**. Leer los originales de las cifras con asterisco que se vayan a citar |
+| 1–2 de enero | Escribir: **apartados 3 y 4 en borrador**. Leer los originales de las cifras con asterisco que se vayan a citar |
 | 3 de enero | Congelar el código y la predicción de PIRLS 2026 |
 | 4 de enero | Revisar y entregar |
 
