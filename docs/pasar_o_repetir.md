@@ -10,57 +10,69 @@ pip install numpy
 python prototipo/pasar_o_repetir.py     # alrededor de un minuto
 ```
 
+Los alumnos son [agentes que planifican, reaccionan, aprenden y se ayudan](agentes.md).
+
 ## Resultado
 
-En desviaciones típicas (DT). Entre paréntesis, el error estándar entre 12 repeticiones.
+En desviaciones típicas (DT). Entre paréntesis, el error estándar entre 10 repeticiones.
 
-| Supuesto | Todo el alumnado | Puntos PISA | Solo los afectados (7,8 %) | · hasta 2.º | · 3.º y 4.º |
+| Agentes | Todo el alumnado | Puntos PISA | Solo los afectados (8 %) | · hasta 2.º | · 3.º y 4.º |
 |---|---|---|---|---|---|
-| Las lagunas frenan | −0,013 (0,003) | −1 | −0,16 (0,03) | −0,55 (0,07) | +0,42 (0,04) |
-| Y repetir desanima | −0,012 (0,002) | −1 | −0,16 (0,03) | −0,54 (0,07) | +0,43 (0,04) |
-| Y el riesgo de repetir motiva a todos | −0,045 (0,004) | −4 | −0,21 (0,03) | −0,62 (0,07) | +0,40 (0,04) |
-| Todo a la vez | −0,045 (0,004) | −4 | −0,21 (0,03) | −0,62 (0,07) | +0,41 (0,04) |
+| Solo reactivos | −0,014 (0,003) | −1 | −0,17 (0,04) | −0,64 (0,09) | +0,52 (0,05) |
+| Con iniciativa | −0,014 (0,003) | −1 | −0,16 (0,04) | −0,63 (0,09) | +0,54 (0,05) |
+| **Con iniciativa y cooperación** | **−0,015 (0,003)** | **−1** | −0,15 (0,04) | −0,61 (0,09) | +0,54 (0,04) |
+| · si repetir les importa poco | −0,013 (0,003) | −1 | −0,16 (0,04) | −0,63 (0,09) | +0,55 (0,05) |
+| · si repetir les importa mucho | −0,018 (0,003) | −2 | −0,17 (0,04) | −0,63 (0,09) | +0,52 (0,05) |
+| · si se impone el efecto de Brasil | −0,043 (0,004) | −4 | −0,23 (0,05) | −0,71 (0,11) | +0,49 (0,05) |
 
 1. **El efecto es pequeño:** de 1 a 4 puntos PISA, frente a los 24 que bajó España en Matemáticas entre 2018 y 2025.
 2. **Los afectados cambian una cosa por otra.** Dominan menos lo de cursos bajos y más lo de cursos altos.
-3. **Podría pesar más el resto que quienes dejan de repetir.** Si el riesgo de repetir hace estudiar más a todos,
-   reducirlo explica unos dos tercios del efecto.
+3. **Los demás apenas estudian menos.** Cuando los agentes deciden solos, que repetir sea más raro casi no cambia su
+   esfuerzo: suspender ya les parece motivo suficiente para estudiar.
 
 **Es un máximo.** Se atribuye a la ley toda la bajada de la repetición entre PISA 2018 y 2025, aunque
 [ya bajaba antes](ley.md#7-se-pasa-de-curso-con-más-facilidad).
 
+### El choque con Brasil
+
+En Brasil, quitar la repetición bajó Matemáticas 0,067 DT. Si en el modelo no repitiera nadie, quienes nunca iban a
+repetir bajarían solo 0,006. **El modelo no reproduce ese dato.** O el caso no es comparable (era Primaria), o falta algo,
+como que el profesorado también afloje. Por eso se mantiene la fila que impone el efecto: es el techo.
+
 ## ¿Se parece a la realidad?
 
-El modelo se ajustó con PISA 2018. **PISA 2025 es la prueba.** Se acepta si la diferencia no llega a 2 veces su
-margen de error (z).
+El modelo se ajustó con PISA 2018, salvo las horas de deberes, que son de 2025. **PISA 2025 es la prueba.** Se acepta si
+la diferencia no llega a 2 veces su margen de error (z).
 
 | | PISA 2018 | Modelo | PISA 2025 | Modelo | z en 2025 |
 |---|---|---|---|---|---|
-| Ha repetido en la ESO | 14,3 % | 14,3 % | 6,8 % | 6,9 % | Dato de entrada |
-| · hogares con menos recursos | 26,1 % | 27,6 % | 13,6 % | 15,2 % | +1,8 · pasa |
-| · segundo cuarto | 17,3 % | 14,7 % | 7,7 % | 6,6 % | −2,0 · pasa por poco |
-| · tercer cuarto | 9,7 % | 9,5 % | 3,5 % | 4,0 % | +1,0 · pasa |
-| · hogares con más recursos | 3,9 % | 5,4 % | 2,5 % | 1,8 % | −1,4 · pasa |
-| Motivación de quien repite frente al resto | −0,25 DT | −0,28 DT | −0,33 DT | −0,30 DT | +0,4 · pasa |
-| **Nota de quien repite frente al resto** | −0,97 DT | −0,91 DT | −0,94 DT | −1,32 DT | **−4,4 · falla** |
+| Ha repetido en la ESO | 14,3 % | 14,2 % | 6,8 % | 6,8 % | Dato de entrada |
+| · hogares con menos recursos | 26,1 % | 27,6 % | 13,6 % | 16,0 % | **+2,9 · falla** |
+| · segundo cuarto | 17,3 % | 14,7 % | 7,7 % | 5,8 % | **−3,6 · falla** |
+| · tercer cuarto | 9,7 % | 9,3 % | 3,5 % | 3,6 % | +0,1 · pasa |
+| · hogares con más recursos | 3,9 % | 5,2 % | 2,5 % | 2,0 % | −1,1 · pasa |
+| Motivación de quien repite frente al resto | −0,25 DT | −0,29 DT | −0,33 DT | −0,36 DT | −0,4 · pasa |
+| Deberes de quien repite frente al resto | — | −0,40 h | −0,29 h | −0,38 h | −1,5 · pasa |
+| **Nota de quien repite frente al resto** | −0,97 DT | −0,97 DT | −0,94 DT | −1,66 DT | **−8,6 · falla** |
 
-La relación entre nota y hogar (0,33 a 0,35) y las diferencias entre centros (13 % a 15 %) también se parecen, pero
-apenas cambian entre los dos años: no prueban mucho.
+El orden es el correcto: repite más quien menos recursos tiene. Pero el modelo exagera la distancia entre los dos primeros
+cuartos. Tampoco acierta la [relación entre deberes y nota](agentes.md#sirve-de-algo-la-iniciativa).
 
-**No es una prueba a ciegas.** Los datos de 2025 ya se conocían, y la influencia del hogar en las notas se añadió al ver
-que la versión anterior fallaba.
+**No es una prueba a ciegas.** Los datos de 2025 ya se conocían al diseñar los agentes.
 
-### Lo que enseñó el fallo de la versión anterior
+### Por qué el hogar cuenta en las notas
 
-Al principio repetían los que menos sabían, y el modelo no acertaba quién repite en 2018. PISA da la pista: **a igual
-nota, el cuarto con menos recursos repetía 11 puntos más que el cuarto con más** (error, 0,7), y 6 más en 2025. La nota de
-PISA se mide después de repetir y tiene su propio error, así que esa cifra puede estar algo inflada.
+Si repitieran solo los que menos saben, el modelo no acertaría quién repite en 2018. PISA da la pista: **a igual nota, el
+cuarto con menos recursos repetía 11 puntos más que el cuarto con más** (error, 0,7), y 6 más en 2025. La nota de PISA se
+mide después de repetir y tiene su propio error, así que esa cifra puede estar algo inflada.
 
 ### Lo que sigue sin explicar
 
 La repetición bajó a la mitad y quienes siguen repitiendo **no están más lejos del resto que antes**. El modelo dice que
-deberían estarlo, porque solo quedarían los casos más graves. Quizá cada centro decide con criterios propios. Es una
-hipótesis, y se puede preguntar a docentes.
+deberían estarlo, porque solo quedarían los casos más graves.
+
+Una explicación posible era que cada centro decidiera con criterios muy distintos. **Los datos no la apoyan:** la parte de
+la repetición que depende del centro es pequeña y baja, del 6,6 % en 2018 al 3,0 % en 2025.
 
 ## Qué dicen los estudios
 
@@ -72,7 +84,7 @@ hipótesis, y se puede preguntar a docentes.
 | [Emparejamiento con PISA (2025)](https://link.springer.com/article/10.1186/s40536-025-00243-0)\*, España | Los repetidores sacan 83 puntos menos que alumnos parecidos. No conoce su nivel previo: no prueba causa |
 
 Brasil e Italia apuntan en direcciones distintas: el efecto de la amenaza de repetir **no está claro**.
-El modelo usa el dato de Brasil, que es el más desfavorable para la norma actual.
+El dato de Brasil, el más desfavorable para la norma actual, se usa solo como techo.
 
 \* Visto solo en el resumen de un buscador: hay que leer el original antes de citarlo.
 
@@ -85,6 +97,8 @@ El modelo usa el dato de Brasil, que es el más desfavorable para la norma actua
 | Cansancio | TIMSS 2023, alumnado de 4.º de Primaria: se supone igual en la ESO |
 | Efecto de la amenaza de repetir | Koppensteiner (2014): Primaria y Brasil |
 | Cuánto pesan en las notas el hogar y lo que no es saber | Ajustado para acertar quién repite en PISA 2018 |
+| Horas de deberes | PISA 2025 (1,5 al día) |
+| Cuánto sube la nota por trabajar, cuánto importa repetir y cuánto ayuda un compañero | **Supuesto** |
 | Cuánto frenan las lagunas y cuánto resta el cansancio | **Supuesto** |
 
 ## Límites
@@ -96,7 +110,13 @@ El modelo usa el dato de Brasil, que es el más desfavorable para la norma actua
 - No simula otros cambios de la ley, como el currículo o los itinerarios.
 - El hambre no está: solo hay datos en Primaria.
 
-## Cambios respecto a la primera versión
+## Cambios entre versiones
 
-La primera decía que la ley afectaba al 10 % del alumnado. Contaba como repetidor a todo el que no pasa de curso,
-y una parte se va a FP Básica o deja la ESO. Con lo que declara el alumnado en PISA, es el 7,5 % como mucho.
+| Versión | Qué cambió | Efecto en la media |
+|---|---|---|
+| 1 | Solo lagunas y repetición. Contaba como repetidor a quien se va a FP Básica o deja la ESO: afectaba al 10 % | De −1 a −2 puntos |
+| 2 | Hogar, centro, motivación y cansancio. Con lo que declara el alumnado en PISA, afecta al 7,5 % como mucho | De −1 a −4 |
+| 3 | Agentes con iniciativa y cooperación. El trabajo cuenta en la nota | De −1 a −4 |
+
+En la versión 3, un primer intento daba agentes que creían que estudiar no servía de nada, porque en el modelo la nota no
+dependía del esfuerzo. Se corrigió antes de sacar conclusiones.

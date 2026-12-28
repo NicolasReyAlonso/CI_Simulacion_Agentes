@@ -37,6 +37,7 @@ comprobarlo con datos reales. Trabajo universitario, en Python, sin fines comerc
 9. **[Experimento: ¿pasar con lagunas o repetir?](pasar_o_repetir.md)** Primera regla legal simulada, con hogar,
    centro, cansancio y motivación, y comparada con PISA.
 10. **[Índice del trabajo](trabajo.md).**
+11. **[Los agentes](agentes.md).** Ahora planifican, reaccionan, aprenden y cooperan. La asignatura valora eso, no el código.
 
 ## Qué se ha aprendido
 
@@ -48,6 +49,10 @@ comprobarlo con datos reales. Trabajo universitario, en Python, sin fines comerc
 - **Una reforma mueve poco:** los efectos encontrados son de 0,1 a 0,15 desviaciones típicas.
 - **Cambiar quién repite mueve poco la media** en la simulación: de 1 a 4 puntos PISA. Los afectados dominan menos lo de
   cursos bajos y más lo de cursos altos.
+- **Si los agentes deciden solos, que repetir sea más raro apenas cambia lo que estudian.** El modelo no reproduce el
+  efecto que se midió en Brasil.
+- **La iniciativa hace más creíbles las decisiones, pero no acerca el modelo a PISA.**
+- **Los centros no deciden de forma muy distinta quién repite:** del centro depende un 6,6 % en 2018 y un 3,0 % en 2025.
 - **A igual nota en PISA, repite más quien tiene menos recursos en casa:** 11 puntos más en 2018 y 6 en 2025.
 - **La misma ley da resultados distintos** según la comunidad y el tipo de centro.
 
@@ -59,6 +64,8 @@ Errores propios ya corregidos, para no repetirlos:
 - Que quienes «nunca» están cansados rindan peor no es concluyente.
 - El primer prototipo examina con ejercicios ya practicados. El experimento de pasar o repetir ya usa problemas nuevos.
 - La norma de pasar de curso afecta como mucho al 7,5 % del alumnado, no al 10 % que se dijo primero.
+- El modelo no acierta del todo quién repite según los recursos de su casa en 2025: con los agentes nuevos fallan dos de
+  los cuatro grupos.
 - PISA 2025 sí refleja una parte de la LOMLOE: sus reglas para pasar de curso, que se aplicaron desde 2021-22.
 
 ## Plan hasta la entrega
@@ -81,7 +88,7 @@ la predicción de PIRLS 2026 por escrito.
 
 ## Qué falta
 
-1. Conocer los requisitos: extensión, formato y normas sobre el uso de IA.
+1. Conocer los requisitos: extensión, formato y plantilla. La IA se puede usar si se menciona.
 2. Decidir cuánto tiempo después se mide lo que se conserva.
 3. Diseñar la versión de **lectura**: qué practica cada agente y qué es un texto «nuevo».
 4. Buscar datos sobre cuánto cambia de verdad la forma de dar clase cuando cambia la ley.
