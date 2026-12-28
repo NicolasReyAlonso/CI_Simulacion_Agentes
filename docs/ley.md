@@ -52,7 +52,7 @@ de alumnos, sin efectos académicos. Simular la LOMCE «sobre el papel» sería 
 | Currículo por competencias | Sí | Quebec: [entre −0,10 y −0,14 DT en Matemáticas](https://ideas.repec.org/a/eee/ecoedu/v41y2014icp137-160.html)\*. Es otra reforma y otro país |
 | Separar pronto en itinerarios | Sí, se retrasa | [Más desigualdad](https://hanushek.stanford.edu/publications/does-educational-tracking-affect-performance-and-inequality-differences-differences)\*; en la media, menos claro |
 | Pruebas externas comparables | Sí | [Mejoras en países de nivel bajo y medio](https://hanushek.stanford.edu/publications/testing)\*, no en los de nivel muy alto |
-| Repetir curso | Sí | En España sale negativo, pero con tamaños muy dispares\*. Sin cifra fiable |
+| Repetir curso | Sí | [Efecto medio nulo](https://repositorio.ispa.pt/handle/10400.12/8339)\* en 84 estudios. [Simulación propia](pasar_o_repetir.md): de 0,01 a 0,05 DT menos al repetir menos |
 | Alumnos por aula | No | — |
 
 DT = desviación típica; 0,2 DT equivalen a [lo que se aprende en un curso](https://ideas.repec.org/p/oec/eduaab/257-en.html)\*
