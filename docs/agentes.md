@@ -74,6 +74,25 @@ Datos de PISA 2025; las cifras del modelo son con la norma posterior. La fila de
   en el modelo sí. Puede que en la realidad quien va mal tarde más en hacer lo mismo, y el modelo no lo recoge.
 - **Lo importante:** la conclusión sobre la norma no depende de la iniciativa.
 
+## Qué partes del temario cubre
+
+Según la [guía docente de 2022/23](https://www2.ulpgc.es/aplicaciones/proyectosdocentes/pdf.php?id_proyecto=66551&NUEVA=1), la última que se encontró en abierto.
+
+| Bloque | Tema | ¿Está en el modelo? |
+|---|---|---|
+| 2 | Agentes reactivos | Sí: cansancio y frustración |
+| 2 | Redes neuronales | Sí: una por alumno |
+| 2 | Agentes que deciden y planifican | Sí: 12 planes en cada evaluación |
+| 2 | Agentes que se adaptan: aprendizaje | Sí: la materia, y si estudiar cunde |
+| 2 | Agentes con estados | En parte: guardan creencias y motivación, pero no hay una máquina de estados |
+| 3 | Conocimiento incierto | Sí: probabilidad de suspender y de repetir |
+| 3 | Razonamiento práctico | Sí: creencias, objetivos y compromiso con un plan |
+| 3 | Arquitecturas híbridas | Sí |
+| 4 | Interacción y trabajo colaborativo | Sí, sencillo: ayuda entre compañeros |
+| 4 | Comunicación | En parte: solo pedir ayuda y responder |
+| 4 | Alcanzar acuerdos | Sí, sencillo: votación de la junta |
+| 2 y 3 | Evolución, razonamiento deductivo | No |
+
 ## Qué no hace
 
 - El profesorado solo vota. No adapta sus clases ni planifica refuerzos.

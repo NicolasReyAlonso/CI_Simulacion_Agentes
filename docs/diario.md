@@ -88,7 +88,8 @@ la predicción de PIRLS 2026 por escrito.
 
 ## Qué falta
 
-1. Conocer los requisitos: extensión, formato y plantilla. La IA se puede usar si se menciona.
+1. Conocer los requisitos: extensión, formato y plantilla. La guía de 2022/23 no los da. La IA se puede usar si se
+   menciona.
 2. Decidir cuánto tiempo después se mide lo que se conserva.
 3. Diseñar la versión de **lectura**: qué practica cada agente y qué es un texto «nuevo».
 4. Buscar datos sobre cuánto cambia de verdad la forma de dar clase cuando cambia la ley.

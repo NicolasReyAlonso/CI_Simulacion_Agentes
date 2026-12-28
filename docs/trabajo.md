@@ -28,6 +28,16 @@ uno de cada diez alumnos y ellos ganan en unos contenidos buena parte de lo que 
 - **Los conceptos de agente**, como la proactividad. El código en sí no cuenta para la nota.
 - **La IA se puede usar** casi sin restricciones, si se menciona.
 
+La [guía docente de 2022/23](https://www2.ulpgc.es/aplicaciones/proyectosdocentes/pdf.php?id_proyecto=66551&NUEVA=1) añade esto. Hay que confirmarlo con la de este curso, en el Campus Virtual:
+
+- El trabajo de curso **se presenta en clase**. Se valoran los conceptos, las técnicas y los métodos, y también cómo se comunica y
+  se redacta.
+- Notas: actividades dirigidas, 50 %; examen, 30 %; asistencia, 10 %; lecturas obligatorias, 10 %. No dice en qué
+  parte entra el trabajo.
+- No dice nada de extensión, formato ni plantilla.
+- Bibliografía básica que conviene citar: Russell y Norvig, *Artificial Intelligence: A Modern Approach*; Nilsson,
+  *Artificial Intelligence: A New Synthesis*; Mas, *Agentes software y sistemas multiagente*.
+
 ### Declaración de uso de IA (borrador)
 
 > En este trabajo se ha usado Claude, de Anthropic, a través de Claude Code. Ha ayudado a buscar bibliografía, a programar el
