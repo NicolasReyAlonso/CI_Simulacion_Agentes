@@ -37,7 +37,9 @@ comprobarlo con datos reales. Trabajo universitario, en Python, sin fines comerc
 9. **[Experimento: ¿pasar con lagunas o repetir?](pasar_o_repetir.md)** Primera regla legal simulada, con hogar,
    centro, cansancio y motivación, y comparada con PISA.
 10. **[Índice del trabajo](trabajo.md).**
-11. **[Los agentes](agentes.md).** Ahora planifican, reaccionan, aprenden y cooperan. La asignatura valora eso, no el código.
+11. **[Los agentes](agentes.md).** Alumnos y docentes planifican, reaccionan, aprenden y se relacionan. La asignatura valora
+    eso, no el código.
+12. **[Borrador del apartado 4, «Los agentes»](trabajo/4_agentes.md).** Primer apartado escrito.
 
 ## Qué se ha aprendido
 
@@ -51,7 +53,9 @@ comprobarlo con datos reales. Trabajo universitario, en Python, sin fines comerc
   cursos bajos y más lo de cursos altos.
 - **Si los agentes deciden solos, que repetir sea más raro apenas cambia lo que estudian.** El modelo no reproduce el
   efecto que se midió en Brasil.
-- **La iniciativa hace más creíbles las decisiones, pero no acerca el modelo a PISA.**
+- **La iniciativa hace más creíbles las decisiones, pero no acerca el modelo a PISA en todo.**
+- **El docente con iniciativa ayuda a quien peor empieza** (unos 3 puntos PISA) sin perjudicar de forma apreciable al resto.
+- **Las dos leyes exigen refuerzo a quien pasa con suspensos.** Con la norma nueva hay más alumnos para las mismas plazas.
 - **Los centros no deciden de forma muy distinta quién repite:** del centro depende un 6,6 % en 2018 y un 3,0 % en 2025.
 - **A igual nota en PISA, repite más quien tiene menos recursos en casa:** 11 puntos más en 2018 y 6 en 2025.
 - **La misma ley da resultados distintos** según la comunidad y el tipo de centro.
@@ -64,8 +68,8 @@ Errores propios ya corregidos, para no repetirlos:
 - Que quienes «nunca» están cansados rindan peor no es concluyente.
 - El primer prototipo examina con ejercicios ya practicados. El experimento de pasar o repetir ya usa problemas nuevos.
 - La norma de pasar de curso afecta como mucho al 7,5 % del alumnado, no al 10 % que se dijo primero.
-- El modelo no acierta del todo quién repite según los recursos de su casa en 2025: con los agentes nuevos fallan dos de
-  los cuatro grupos.
+- El modelo no acierta del todo quién repite según los recursos de su casa en 2025: en la última versión fallan tres
+  de los cuatro grupos.
 - PISA 2025 sí refleja una parte de la LOMLOE: sus reglas para pasar de curso, que se aplicaron desde 2021-22.
 
 ## Plan hasta la entrega
@@ -76,7 +80,7 @@ El trabajo se entrega **antes del 5 de enero de 2027**. El alcance está confirm
 |---|---|
 | 28–29 de diciembre | Pregunta e índice: **hecho**. Falta revisar los requisitos de la asignatura |
 | 30–31 de diciembre | Hogar, motivación, cansancio y comparación con PISA: **hecho**. Falta la predicción de PIRLS 2026 |
-| 1–2 de enero | Escribir. Leer los originales de las cifras con asterisco que se vayan a citar |
+| 1–2 de enero | Escribir: **apartado 4 en borrador**. Leer los originales de las cifras con asterisco que se vayan a citar |
 | 3 de enero | Congelar el código y la predicción de PIRLS 2026 |
 | 4 de enero | Revisar y entregar |
 

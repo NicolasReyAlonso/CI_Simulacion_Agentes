@@ -1,7 +1,8 @@
 """¿Cuánto cambia lo que se aprende en la ESO si la ley permite pasar de curso con más suspensos?
 
 Uso:  python prototipo/pasar_o_repetir.py            (entre uno y dos minutos; solo requiere numpy)
-      python prototipo/pasar_o_repetir.py --alumno   (qué piensa y decide un alumno; unos segundos)
+      python prototipo/pasar_o_repetir.py --diario   (qué piensan y deciden un alumno y un docente)
+      python prototipo/pasar_o_repetir.py --refuerzo (a quién atiende el profesorado según lo que le importa)
 
 Los mismos alumnos hacen la ESO dos veces: repitiendo tanto como antes de la LOMLOE y tanto como
 después. A los 15-16 años se les examina con problemas nuevos. Son alumnos que llegan a 1.º de ESO
@@ -12,7 +13,11 @@ Cada alumno es un agente híbrido:
 - Reacciona: el cansancio del día y la frustración recortan lo que tenía previsto.
 - Tiene iniciativa: en cada evaluación actualiza lo que cree, imagina varios planes de estudio,
   elige el que más le compensa según sus objetivos y se compromete con él hasta la siguiente.
-- Se relaciona: pide ayuda a compañeros, y el profesorado vota en junta quién repite.
+- Se relaciona: pide ayuda a compañeros y refuerzo a su profesor.
+
+Cada docente (uno por materia y centro) es otro agente. Ve las notas y quién le pide refuerzo, prevé qué
+pasaría si se lo diera a unos o a otros, elige y aprende si le funciona. Su atención es limitada: lo que
+dedica a cinco alumnos se lo quita al resto. A final de curso, vota en junta quién repite.
 
 Etiquetas: [dato] medido; [ajuste] calibrado para cumplir un dato; [supuesto] elegido por nosotros.
 """
@@ -57,26 +62,32 @@ INTENSIDADES = (0, 1, 2, 3, 4, 6)             # ejercicios diarios en casa entre
 COSTE = 0.035                                 # [ajuste] horas de deberes en PISA 2025 (1,5 al día)
 GUSTO = 0.05                                  # [supuesto] cuánto compensa estudiar por la motivación propia
 DUDA = 0.5                                    # [supuesto] inseguridad sobre la nota que se va a sacar, en DT
+PLAZAS, REFUERZO = 5, 1.3                     # [supuesto] alumnos con refuerzo por clase, y cuánto más aprovechan
+CUIDADO = 0.15                                # [supuesto] cuánto importa a cada docente, de media, quien va peor
+DEBER = 0.2                                   # [supuesto] peso de la obligación legal con quien pasó suspenso
 AYUDA = 1.3                                   # [supuesto] cuánto más se aprovecha la práctica con un compañero
 
 
 @dataclass(frozen=True)
 class Mente:
-    planifica: bool = True   # si no, hace deberes por costumbre, repartidos por igual
-    coopera: bool = True
+    alumnado: bool = True    # si no, hace deberes por costumbre, repartidos por igual, y no pide ayuda
+    profesorado: bool = True  # si no, atiende a todos por igual
     repetir: float = 10      # [supuesto] cuánto pesa repetir, en materias suspensas; un curso tiene diez
+    cuidado: float = CUIDADO
+    deber: float = DEBER
     amenaza: float = 0       # esfuerzo en clase que se impone a todos por el riesgo de repetir
 
 
 MENTES = {
-    "Solo reactivos": Mente(planifica=False, coopera=False),
-    "Con iniciativa": Mente(coopera=False),
-    "Con iniciativa y cooperación": Mente(),
+    "Solo reactivos": Mente(alumnado=False, profesorado=False),
+    "Alumnado con iniciativa": Mente(profesorado=False),
+    "Alumnado y profesorado": Mente(),
     "- si repetir importa poco": Mente(repetir=3),
     "- si repetir importa mucho": Mente(repetir=30),
     "- con el efecto de Brasil": Mente(amenaza=0.21),  # [ajuste] sin repetición, -0,067 DT (Koppensteiner, 2014)
 }
-COMPLETA = "Con iniciativa y cooperación"
+COMPLETA = "Alumnado y profesorado"
+CRITERIOS = ("nadie", "quien está a punto de aprobar", "quien va peor", "quien lo pide", "quien arrastra la materia")
 
 
 def normal(x):
@@ -112,6 +123,25 @@ def pedir_ayuda(plan, margen, centro, suerte):
     return pide & (suerte < (ofrecen / np.maximum(piden, 1))[centro])
 
 
+def repartir_refuerzo(margen, piden, pendiente, cunde, cuidado, deber, azar):
+    """Cada docente imagina a quién dar refuerzo, prevé el resultado y elige. Devuelve quién lo recibe y el criterio."""
+    por_clase = lambda x: x.reshape(CENTROS, POR_CENTRO, MATERIAS)
+    margen, piden, pendiente = map(por_clase, (margen, piden, pendiente))
+    necesita = (margen < 0) | pendiente
+    prioridad = np.stack([margen, -margen, 9 * piden - margen, 9 * pendiente - margen])
+    prioridad = np.where(necesita, prioridad, -np.inf)
+    prioridad[0][margen >= 0] = -np.inf
+    puesto = np.argsort(np.argsort(-prioridad, 2, kind="stable"), 2)
+    recibe = np.concatenate([np.zeros((1, *margen.shape), bool), (puesto < PLAZAS) & (prioridad > -np.inf)])
+    pierde = recibe.mean(2, keepdims=True)             # la atención que se da a unos se quita a todos
+    aprueban = normal((margen + cunde[:, None] * (recibe - pierde)) / DUDA).sum(2)
+    valor = (aprueban + cuidado * (recibe * np.clip(-margen, 0, 2)).sum(2)
+             + deber * (recibe & pendiente).sum(2) + 0.1 * azar)
+    criterio = valor.argmax(0)
+    elegido = np.take_along_axis(recibe, criterio[None, :, None, :], 0)[0]
+    return elegido.reshape(-1, MATERIAS), criterio
+
+
 def simular(mente, ley, semilla, listones=None):
     """Primaria y cuatro años de ESO. Con la misma semilla, los alumnos y su suerte son los mismos."""
     rng, n = np.random.default_rng(semilla), CENTROS * POR_CENTRO
@@ -138,6 +168,7 @@ def simular(mente, ley, semilla, listones=None):
     cansado = np.array(FRECUENCIA_CANSANCIO)[rng.choice(4, size=n, p=REPARTO_CANSANCIO)]
     motivacion_propia = 0.1 * hogar + sqrt(0.99) * rng.normal(size=n)  # [dato] apenas depende del hogar
     motivacion = motivacion_propia.copy()
+    cuidado = mente.cuidado * rng.exponential(size=(CENTROS, MATERIAS))  # cada docente tiene su forma de ser
     costumbre = np.array(HORAS_DEBERES)[rng.choice(6, size=n, p=REPARTO_DEBERES)] / HORAS / (1 - 0.5 * cansado.mean())
 
     # Una red por alumno
@@ -165,6 +196,8 @@ def simular(mente, ley, semilla, listones=None):
     curso, repetido, dominio, guardados = np.zeros(n, int), np.zeros((n, CURSOS), bool), None, []
     rinde, plan, ayudado = np.full(n, 0.5), np.repeat(costumbre[:, None] / MATERIAS, MATERIAS, 1), np.zeros((n, MATERIAS), bool)
     margen, suspenden, historia = None, [], []
+    cunde, refuerzo, atencion = np.full((CENTROS, MATERIAS), 0.5), np.zeros((n, MATERIAS), bool), np.ones((n, MATERIAS))
+    pendiente = np.zeros((n, MATERIAS), bool)
     for anio in range(CURSOS):
         aciertos, deberes, trabajo = np.zeros(n), np.zeros(n), np.zeros((n, MATERIAS))
         # Las notas no dependen solo de lo que se sabe: también del hogar y de otras cosas (conducta, faltas...)
@@ -184,7 +217,7 @@ def simular(mente, ley, semilla, listones=None):
             uni = rng.integers(0, dia * UNIDADES // DIAS + 1, size=nada)
             atiende, problema = rng.random(nada), rng.integers(VARIEDAD, size=nada)
             p_util = aprovecha[filas, mat] * (np.exp(PESO_MOTIVACION * motivacion) * (1 - DANO_CANSANCIO * agotado))[:, None]
-            p_util[:, :CLASE] *= alerta if anio else 1
+            p_util[:, :CLASE] *= (alerta if anio else 1) * atencion[filas, mat[:, :CLASE]]
             p_util[:, CLASE:] *= hueco * np.where(ayudado[filas, elegidas], AYUDA, 1)
             c = curso[:, None]
             if dominio is not None:
@@ -209,6 +242,7 @@ def simular(mente, ley, semilla, listones=None):
             motivacion += FRUSTRACION * z - 0.1 * (motivacion - motivacion_propia)
             aciertos[:] = 0
             azar, suerte = rng.gumbel(size=(n, 2 * len(INTENSIDADES))), rng.random((n, MATERIAS))
+            azar_docente = rng.gumbel(size=(len(CRITERIOS), CENTROS, MATERIAS))
             hecho, trabajo = trabajo, np.zeros((n, MATERIAS))
             if anio == 0:
                 continue
@@ -219,21 +253,32 @@ def simular(mente, ley, semilla, listones=None):
             liston = next(fijados) if fijados else np.quantile(notas.min(1), SUSPENDE_ALGO)
             guardados.append(liston)
             antes, margen = margen, (notas - liston) / notas.std()
-            if not mente.planifica:
-                continue
-            if antes is not None:  # aprende de su experiencia: ¿mejora más en lo que más ha trabajado?
-                mas, mejora = hecho - hecho.mean(1, keepdims=True), margen - antes
-                visto = (mas * mejora).sum(1) / np.maximum((mas**2).sum(1), 0.1)
-                rinde = np.maximum(rinde + 0.3 * (np.clip(visto, -1, 2) - rinde) * (mas.max(1) > 0.1), 0)
-            plan = deliberar(margen, rinde, riesgo, motivacion, mente, azar)
-            if mente.coopera:
+            if mente.alumnado:
+                if antes is not None:  # aprende de su experiencia: ¿mejora más en lo que más ha trabajado?
+                    mas, mejora = hecho - hecho.mean(1, keepdims=True), margen - antes
+                    visto = (mas * mejora).sum(1) / np.maximum((mas**2).sum(1), 0.1)
+                    rinde = np.maximum(rinde + 0.3 * (np.clip(visto, -1, 2) - rinde) * (mas.max(1) > 0.1), 0)
+                plan = deliberar(margen, rinde, riesgo, motivacion, mente, azar)
                 ayudado = pedir_ayuda(plan, margen, centro, suerte)
+            criterio = np.zeros((CENTROS, MATERIAS), int)
+            if mente.profesorado:
+                if antes is not None:  # aprende si su refuerzo funciona: ¿mejora más quien lo recibió?
+                    clase, mejora = refuerzo.reshape(CENTROS, -1, MATERIAS), (margen - antes).reshape(CENTROS, -1, MATERIAS)
+                    con, sin = clase.sum(1), (~clase).sum(1)
+                    visto = (mejora * clase).sum(1) / np.maximum(con, 1) - (mejora * ~clase).sum(1) / np.maximum(sin, 1)
+                    cunde = np.maximum(cunde + 0.3 * (np.clip(visto, -1, 2) - cunde) * (con > 0), 0)
+                piden = (plan > 0.5) & (margen < 0) if mente.alumnado else np.zeros((n, MATERIAS), bool)
+                refuerzo, criterio = repartir_refuerzo(margen, piden, pendiente, cunde, cuidado, mente.deber, azar_docente)
+                quita = refuerzo.reshape(CENTROS, -1, MATERIAS).mean(1)[centro]
+                atencion = np.where(refuerzo, REFUERZO, (1 - quita * REFUERZO) / (1 - quita))
             historia.append(dict(margen=margen, plan=plan, ayudado=ayudado, rinde=rinde.copy(), riesgo=riesgo,
-                                 curso=curso.copy(), anio=anio, prueba=(dia + 1) // EVALUACION))
+                                 curso=curso.copy(), anio=anio, prueba=(dia + 1) // EVALUACION, refuerzo=refuerzo,
+                                 criterio=criterio, cunde=cunde.copy(), pendiente=pendiente))
         margen = None
         dominio = dominio_de_todo(conocidos)
         votos_azar = rng.normal(size=(n, MATERIAS))
         if anio == 0:
+            al_empezar = dominio[:, 0].mean(1)
             curso += 1
             continue
         suspensos = (notas < liston).sum(1)
@@ -250,9 +295,13 @@ def simular(mente, ley, semilla, listones=None):
         repetido[todos, curso] |= repite
         motivacion -= DESANIMO * repite
         curso = curso + ~repite
+        pendiente = (notas < liston) & ~repite[:, None]      # pasa con la materia suspensa: la ley pide refuerzo
     return dict(final=dominio_de_todo(nuevos), curso=curso, repetidor=repetido.any(1), listones=guardados,
                 hogar=hogar, centro=centro, motivacion=motivacion, horas=deberes * HORAS,
-                suspenden=np.mean(suspenden), suspensos=suspensos, historia=historia)
+                suspenden=np.mean(suspenden), suspensos=suspensos, historia=historia,
+                al_empezar=al_empezar,
+                criterios=np.bincount(np.ravel([h["criterio"] for h in historia]), minlength=5) / len(historia) / criterio.size,
+                pendientes=np.mean([h["pendiente"].any(1).mean() for h in historia]))
 
 
 def perfil(r):
@@ -270,7 +319,8 @@ def perfil(r):
             mot[rep].mean() - mot[~rep].mean() if rep.any() else np.nan,
             horas.mean(), horas[rep].mean() - horas[~rep].mean() if rep.any() else np.nan,
             media(poco) - media(~poco & ~mucho), media(mucho) - media(~poco & ~mucho), 100 * r["suspenden"],
-            *(horas[(r["suspensos"] >= a) & (r["suspensos"] <= b)].mean() for a, b in ((0, 0), (1, 3), (4, 7), (8, 10)))]
+            *(horas[(r["suspensos"] >= a) & (r["suspensos"] <= b)].mean() for a, b in ((0, 0), (1, 3), (4, 7), (8, 10))),
+            100 * r["pendientes"], *(100 * r["criterios"])]
 
 
 def comparar(args):
@@ -280,7 +330,7 @@ def comparar(args):
     dt, distinto = a["final"].mean((1, 2)).std(), a["curso"] != b["curso"]
     dif = (b["final"] - a["final"]) / dt
     return [dif.mean(), 100 * distinto.mean(), dif[distinto].mean(), dif[distinto][:, :3].mean(),
-            dif[distinto][:, 3:].mean(), dif[~distinto].mean(), *perfil(a), *perfil(b)]
+            dif[distinto][:, 3:].mean(), dif[~distinto].mean(), *perfil(a), *perfil(b)], (a["final"].mean((1, 2)), a["al_empezar"])
 
 
 EFECTOS = ("todos", "% afectado", "afectados", "- hasta 2.º", "- 3.º y 4.º", "el resto")
@@ -305,6 +355,8 @@ PERFIL = {  # nombre: (dato antes, error), (dato después, error)  (analisis/rep
     "- si suspende de 1 a 3": (nd, nd),
     "- si suspende de 4 a 7": (nd, nd),
     "- si suspende 8 o más": (nd, nd),
+    "arrastra materias, %": (nd, nd),
+    **{f"refuerzo a {c}, %": (nd, nd) for c in CRITERIOS},
 }
 
 
@@ -312,20 +364,27 @@ def main():
     tareas = [(m, s, "después") for m in MENTES.values() for s in range(SEMILLAS)]
     tareas += [(MENTES[COMPLETA], s, "nunca") for s in range(SEMILLAS)]
     with ProcessPoolExecutor() as ex:
-        r = np.array(list(ex.map(comparar, tareas))).reshape(len(MENTES) + 1, SEMILLAS, -1)
+        cifras, finales = zip(*ex.map(comparar, tareas))
+    r = np.array(cifras).reshape(len(MENTES) + 1, SEMILLAS, -1)
     media, error = np.nanmean(r, 1), np.nanstd(r, 1, ddof=1) / SEMILLAS**0.5
     print("EFECTO de repetir tan poco como después de la LOMLOE, en desviaciones típicas (error estándar)\n")
     print(f"{'':32s}" + "".join(f"{c:>15s}" for c in EFECTOS) + f"{'puntos PISA':>14s}")
     for nombre, m, e in zip([*MENTES, "PRUEBA: si no repitiera nadie"], media, error):
         print(f"{nombre:32s}" + "".join(f"{f'{a:+.3f} ({b:.3f})':>15s}" for a, b in zip(m, e[:len(EFECTOS)]))
               + f"{PUNTOS_PISA * m[0]:+14.1f}")
+    # Mismos alumnos y misma norma (la anterior): ¿qué cambia si el profesorado tiene iniciativa?
+    (sin, base), (con, _) = (np.array(finales[i * SEMILLAS:(i + 1) * SEMILLAS]).swapaxes(0, 1) for i in (1, 2))
+    gana, cuarto = (con - sin) / sin.std(1, keepdims=True), np.argsort(np.argsort(base, 1), 1) * 4 // base.shape[1]
+    print("\nQUÉ APORTA EL PROFESORADO CON INICIATIVA, en DT, con la norma anterior: " + "; ".join(
+        f"{que} {x.mean():+.3f} ({x.std(ddof=1) / SEMILLAS**0.5:.3f})" for que, x in [("todos", gana.mean(1))] + [
+            (f"cuarto {q + 1} al acabar Primaria", np.array([g[c == q].mean() for g, c in zip(gana, cuarto)])) for q in range(4)]))
     k, n = len(EFECTOS), len(PERFIL)
     for nombre in ("Solo reactivos", COMPLETA):
         fila = list(MENTES).index(nombre)
         print(f"\nCOMPARACIÓN CON DATOS REALES: {nombre}. z: diferencia entre su margen de error; es aceptable por debajo de 2")
-        print(f"{'':32s}" + "".join(f"{a:>16s}{'modelo':>16s}{'z':>7s}" for a in ("Antes: real", "Después: real")))
+        print(f"{'':42s}" + "".join(f"{a:>16s}{'modelo':>16s}{'z':>7s}" for a in ("Antes: real", "Después: real")))
         for i, (que, reales) in enumerate(PERFIL.items()):
-            texto = f"{que:32s}"
+            texto = f"{que:42s}"
             for (real, ee), col in zip(reales, (k + i, k + n + i)):
                 m, e = media[fila, col], error[fila, col]
                 z = "" if np.isnan(ee) else f"{(m - real) / np.hypot(e, ee):+.1f}"
@@ -334,8 +393,8 @@ def main():
             print(texto)
 
 
-def contar_alumno(semilla=0):
-    """Sigue al mismo alumno con las dos normas: qué cree, qué se propone y qué hace."""
+def contar_diario(semilla=0):
+    """Sigue al mismo alumno con las dos normas, y a un docente: qué creen, qué se proponen y qué hacen."""
     antes = simular(MENTES[COMPLETA], "antes", semilla)
     despues = simular(MENTES[COMPLETA], "después", semilla, antes["listones"])
     # El que más cambia de planes, entre quienes repiten solo con la norma anterior y tienen una motivación corriente
@@ -351,9 +410,39 @@ def contar_alumno(semilla=0):
                     + (f"centrado en las materias {', '.join(map(str, foco))}" if len(foco) else "repartidas por igual"))
             print(f"  {h['curso'][quien]}.º, evaluación {h['prueba']}: suspende {(m < 0).sum()}, cree que el estudio le cunde "
                   f"{h['rinde'][quien]:.2f} y que el riesgo de repetir es del {100 * h['riesgo']:.0f} % -> {hace}"
-                  + (", con ayuda" if h["ayudado"][quien].any() else ""))
+                  + (", con ayuda" if h["ayudado"][quien].any() else "")
+                  + (f", con refuerzo en {', '.join(map(str, np.flatnonzero(h['refuerzo'][quien])))}" if h["refuerzo"][quien].any() else ""))
         print(f"  Acierto final en problemas nuevos: {100 * r['final'][quien].mean():.0f} %")
+    # El docente que más cambia de criterio
+    criterios = np.array([h["criterio"] for h in antes["historia"]])
+    c, m = np.unravel_index((np.diff(criterios, axis=0) != 0).sum(0).argmax(), criterios.shape[1:])
+    print(f"\nDocente de la materia {m} en el centro {c}, con la norma de ANTES")
+    for h in antes["historia"]:
+        clase = slice(c * POR_CENTRO, (c + 1) * POR_CENTRO)
+        mio = h["margen"][clase, m]
+        print(f"  Año {h['anio']}, evaluación {h['prueba']}: suspenden {(mio < 0).sum()} de {POR_CENTRO}, arrastran la materia "
+              f"{h['pendiente'][clase, m].sum()}, cree que el refuerzo funciona {h['cunde'][c, m]:.2f} -> refuerzo a "
+              f"{CRITERIOS[h['criterio'][c, m]]} ({h['refuerzo'][clase, m].sum()} alumnos)")
+
+
+def atendidos(args):
+    """Porcentaje que recibe refuerzo: muy lejos, lejos y cerca del aprobado; con y sin la materia pendiente."""
+    mente, ley, semilla = args
+    historia = simular(mente, ley, semilla)["historia"]
+    m, g, p = (np.concatenate([h[k].ravel() for h in historia]) for k in ("margen", "refuerzo", "pendiente"))
+    return [100 * g[x].mean() for x in (m < -1.5, (m >= -1.5) & (m < -0.5), (m >= -0.5) & (m < 0), p, (m < 0) & ~p)]
+
+
+def contar_refuerzo():
+    casos = {"Modelo completo, antes": (Mente(), "antes"), "Modelo completo, después": (Mente(), "después"),
+             "Sin obligación legal ni cuidado: solo aprobados": (Mente(cuidado=0, deber=0), "antes")}
+    with ProcessPoolExecutor() as ex:
+        r = np.array(list(ex.map(atendidos, [(*c, s) for c in casos.values() for s in range(SEMILLAS)])))
+    print("% DE SUSPENSOS QUE RECIBE REFUERZO, según la distancia al aprobado en DT (error estándar)\n")
+    print(f"{'':50s}" + "".join(f"{c:>15s}" for c in ("más de 1,5", "de 0,5 a 1,5", "menos de 0,5", "pendiente", "no pendiente")))
+    for nombre, x in zip(casos, r.reshape(len(casos), SEMILLAS, -1)):
+        print(f"{nombre:50s}" + "".join(f"{f'{a:.1f} ({b:.1f})':>15s}" for a, b in zip(x.mean(0), x.std(0, ddof=1) / SEMILLAS**0.5)))
 
 
 if __name__ == "__main__":
-    contar_alumno() if "--alumno" in sys.argv else main()
+    {"--diario": contar_diario, "--refuerzo": contar_refuerzo}.get(sys.argv[-1], main)()

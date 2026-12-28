@@ -10,7 +10,7 @@ pip install numpy
 python prototipo/pasar_o_repetir.py     # alrededor de un minuto
 ```
 
-Los alumnos son [agentes que planifican, reaccionan, aprenden y se ayudan](agentes.md).
+Alumnos y docentes son [agentes que planifican, reaccionan, aprenden y se relacionan](trabajo/4_agentes.md).
 
 ## Resultado
 
@@ -18,12 +18,12 @@ En desviaciones típicas (DT). Entre paréntesis, el error estándar entre 10 re
 
 | Agentes | Todo el alumnado | Puntos PISA | Solo los afectados (8 %) | · hasta 2.º | · 3.º y 4.º |
 |---|---|---|---|---|---|
-| Solo reactivos | −0,014 (0,003) | −1 | −0,17 (0,04) | −0,64 (0,09) | +0,52 (0,05) |
-| Con iniciativa | −0,014 (0,003) | −1 | −0,16 (0,04) | −0,63 (0,09) | +0,54 (0,05) |
-| **Con iniciativa y cooperación** | **−0,015 (0,003)** | **−1** | −0,15 (0,04) | −0,61 (0,09) | +0,54 (0,04) |
-| · si repetir les importa poco | −0,013 (0,003) | −1 | −0,16 (0,04) | −0,63 (0,09) | +0,55 (0,05) |
-| · si repetir les importa mucho | −0,018 (0,003) | −2 | −0,17 (0,04) | −0,63 (0,09) | +0,52 (0,05) |
-| · si se impone el efecto de Brasil | −0,043 (0,004) | −4 | −0,23 (0,05) | −0,71 (0,11) | +0,49 (0,05) |
+| Solo reactivos | −0,013 (0,003) | −1 | −0,17 (0,04) | −0,62 (0,09) | +0,50 (0,05) |
+| Alumnado con iniciativa | −0,017 (0,003) | −1 | −0,18 (0,05) | −0,62 (0,10) | +0,49 (0,06) |
+| **Alumnado y profesorado con iniciativa** | **−0,016 (0,004)** | **−1** | −0,15 (0,05) | −0,63 (0,11) | +0,56 (0,06) |
+| · si repetir les importa poco | −0,013 (0,004) | −1 | −0,14 (0,05) | −0,61 (0,10) | +0,57 (0,06) |
+| · si repetir les importa mucho | −0,017 (0,004) | −1 | −0,16 (0,05) | −0,62 (0,10) | +0,55 (0,05) |
+| · si se impone el efecto de Brasil | −0,043 (0,005) | −4 | −0,19 (0,06) | −0,68 (0,11) | +0,55 (0,05) |
 
 1. **El efecto es pequeño:** de 1 a 4 puntos PISA, frente a los 24 que bajó España en Matemáticas entre 2018 y 2025.
 2. **Los afectados cambian una cosa por otra.** Dominan menos lo de cursos bajos y más lo de cursos altos.
@@ -36,7 +36,7 @@ En desviaciones típicas (DT). Entre paréntesis, el error estándar entre 10 re
 ### El choque con Brasil
 
 En Brasil, quitar la repetición bajó Matemáticas 0,067 DT. Si en el modelo no repitiera nadie, quienes nunca iban a
-repetir bajarían solo 0,006. **El modelo no reproduce ese dato.** O el caso no es comparable (era Primaria), o falta algo,
+repetir bajarían solo 0,010. **El modelo no reproduce ese dato.** O el caso no es comparable (era Primaria), o falta algo,
 como que el profesorado también afloje. Por eso se mantiene la fila que impone el efecto: es el techo.
 
 ## ¿Se parece a la realidad?
@@ -46,17 +46,17 @@ la diferencia no llega a 2 veces su margen de error (z).
 
 | | PISA 2018 | Modelo | PISA 2025 | Modelo | z en 2025 |
 |---|---|---|---|---|---|
-| Ha repetido en la ESO | 14,3 % | 14,2 % | 6,8 % | 6,8 % | Dato de entrada |
-| · hogares con menos recursos | 26,1 % | 27,6 % | 13,6 % | 16,0 % | **+2,9 · falla** |
-| · segundo cuarto | 17,3 % | 14,7 % | 7,7 % | 5,8 % | **−3,6 · falla** |
-| · tercer cuarto | 9,7 % | 9,3 % | 3,5 % | 3,6 % | +0,1 · pasa |
-| · hogares con más recursos | 3,9 % | 5,2 % | 2,5 % | 2,0 % | −1,1 · pasa |
-| Motivación de quien repite frente al resto | −0,25 DT | −0,29 DT | −0,33 DT | −0,36 DT | −0,4 · pasa |
-| Deberes de quien repite frente al resto | — | −0,40 h | −0,29 h | −0,38 h | −1,5 · pasa |
-| **Nota de quien repite frente al resto** | −0,97 DT | −0,97 DT | −0,94 DT | −1,66 DT | **−8,6 · falla** |
+| Ha repetido en la ESO | 14,3 % | 14,1 % | 6,8 % | 6,7 % | Dato de entrada |
+| · hogares con menos recursos | 26,1 % | 27,6 % | 13,6 % | 16,1 % | **+2,6 · falla** |
+| · segundo cuarto | 17,3 % | 14,7 % | 7,7 % | 6,1 % | **−2,7 · falla** |
+| · tercer cuarto | 9,7 % | 9,7 % | 3,5 % | 3,7 % | +0,2 · pasa |
+| · hogares con más recursos | 3,9 % | 4,6 % | 2,5 % | 1,2 % | **−3,1 · falla** |
+| Motivación de quien repite frente al resto | −0,25 DT | −0,30 DT | −0,33 DT | −0,38 DT | −0,8 · pasa |
+| Deberes de quien repite frente al resto | — | −0,39 h | −0,29 h | −0,35 h | −0,9 · pasa |
+| **Nota de quien repite frente al resto** | −0,97 DT | −0,93 DT | −0,94 DT | −1,58 DT | **−5,1 · falla** |
 
-El orden es el correcto: repite más quien menos recursos tiene. Pero el modelo exagera la distancia entre los dos primeros
-cuartos. Tampoco acierta la [relación entre deberes y nota](agentes.md#sirve-de-algo-la-iniciativa).
+El orden es el correcto: repite más quien menos recursos tiene. Pero en 2025 el modelo exagera la diferencia entre los
+hogares con más y con menos recursos. Tampoco acierta la relación entre [deberes y nota](trabajo/4_agentes.md#49-qué-aporta-la-iniciativa).
 
 **No es una prueba a ciegas.** Los datos de 2025 ya se conocían al diseñar los agentes.
 
@@ -116,7 +116,8 @@ El dato de Brasil, el más desfavorable para la norma actual, se usa solo como t
 |---|---|---|
 | 1 | Solo lagunas y repetición. Contaba como repetidor a quien se va a FP Básica o deja la ESO: afectaba al 10 % | De −1 a −2 puntos |
 | 2 | Hogar, centro, motivación y cansancio. Con lo que declara el alumnado en PISA, afecta al 7,5 % como mucho | De −1 a −4 |
-| 3 | Agentes con iniciativa y cooperación. El trabajo cuenta en la nota | De −1 a −4 |
+| 3 | Alumnos con iniciativa y cooperación. El trabajo cuenta en la nota | De −1 a −4 |
+| 4 | Docentes con iniciativa: deciden a quién dar refuerzo | De −1 a −4 |
 
 En la versión 3, un primer intento daba agentes que creían que estudiar no servía de nada, porque en el modelo la nota no
 dependía del esfuerzo. Se corrigió antes de sacar conclusiones.
