@@ -5,6 +5,7 @@ Proyecto universitario, sin fines comerciales.
 
 - [Modelo causal y parámetros](docs/modelo_causal.md): qué influye en el aprendizaje, cuánto y con qué evidencia.
 - [Validación](docs/validacion.md): con qué datos reales se compara la simulación y cómo se mide el error.
+- [Qué evalúa este estudio](docs/objetivo.md): el aprendizaje y cómo medirlo (borrador a debate).
 - [¿Mejoran los indicadores sin que mejore el aprendizaje?](docs/indicadores_criticos.md): análisis crítico con datos de España.
 - [Prototipo de prueba](docs/prototipo.md): primera simulación mínima, con hambre, cansancio y una red por alumno.
 - [`datos/`](datos): valores reales de España que el modelo debe reproducir.
