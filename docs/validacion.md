@@ -38,9 +38,13 @@ respuesta:
 | A veces | 501,7 | 528,7 | 503,5 | 526,6 |
 | Nunca | 511,4 | 535,8 | 497,5 | 518,3 |
 
-El hambre sigue una escalera. El cansancio, no: quienes nunca están cansados no son los mejores.
-**Las dos formas se repiten en dos muestras, años y materias distintos**, así que son un buen
-objetivo para los agentes. En ambos estudios, el 20 % llega con hambre cada día.
+El hambre sigue una escalera en los dos estudios. Con el cansancio, lo sólido es que quienes lo
+sienten **cada día** rinden peor (unos 15 puntos menos que «a veces», a iguales recursos). Que
+«nunca» rinda algo peor que «a veces» no es concluyente: la diferencia es de 1,6 y 1,9 errores
+estándar en cada estudio por separado. En ambos, el 20 % llega con hambre cada día.
+
+**Ojo con lo que mide la pregunta de hambre.** No es pobreza: llega con hambre cada día el 22 %
+del tercio con menos recursos en casa y el 17 % del tercio con más.
 
 ## 2. Evolución
 
@@ -161,7 +165,7 @@ las predicciones **antes** de comparar. Cada simulación debe repetirse con vari
 |---|---|
 | [INEE, PISA](https://www.educacionfpydeportes.gob.es/inee/bases-datos/evaluaciones-internacionales/pisa.html) | PISA 2022 y el conjunto 2000–2015 |
 | [INEE, TIMSS](https://www.educacionfpydeportes.gob.es/inee/bases-datos/evaluaciones-internacionales/timss.html) | TIMSS 2023 |
-| [OCDE](https://webfs.oecd.org/pisa2022/index.html) | `CY09_MS_STU_PUF.zip` (2025, 1 GB) y `SPSS_STU_QQQ.zip` de la carpeta `pisa2018` (0,5 GB) |
+| [OCDE](https://webfs.oecd.org/pisa2022/index.html) | `CY09_MS_STU_PUF.zip` (2025, 1 GB) y `SPSS_STU_QQQ.zip` de la carpeta `pisa2018` (0,5 GB). Para comparar con la OCDE, también `STU_QQQ_SPSS.zip` de `pisa2022` (0,7 GB) |
 | [IEA, PIRLS 2021](https://pirls2021.org/data/) | `P21_Data_SPSS.zip` (0,3 GB) |
 
 2. Descomprimirlos en `microdatos/` (Git la ignora).

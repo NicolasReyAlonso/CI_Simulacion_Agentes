@@ -162,7 +162,7 @@ transmiten de un día a otro.
 | Factor | Actúa sobre | Valor de partida | Evidencia | Fuente |
 |---|---|---|---|---|
 | Hambre: frecuencia | — | Llega con hambre cada día el 20,2 %; casi cada día, el 15,4 % | Dato descriptivo | Cálculo propio, TIMSS 2023 (4.º de Primaria); PIRLS 2021 da casi lo mismo |
-| Hambre: efecto | Atención | Entre 0 y 0,1 DT (experimentos). La diferencia observada es mayor: −0,28 DT en matemáticas y −0,44 DT en lectura entre «cada día» y «nunca», a iguales recursos en casa | Causal el rango; asociación la diferencia | [Desayuno en clase](https://www.nber.org/papers/w17720), [experimento USDA](https://www.nber.org/papers/w20308) y cálculo propio |
+| Hambre: efecto | Atención | Dar desayuno a todos: entre 0 y 0,1 DT (experimentos). Diferencia observada entre «cada día» y «nunca», a iguales recursos: −0,28 DT en matemáticas y −0,44 DT en lectura. **Son medidas distintas: no se comparan directamente** | Causal el rango; asociación la diferencia | [Desayuno en clase](https://www.nber.org/papers/w17720), [experimento USDA](https://www.nber.org/papers/w20308) y cálculo propio |
 | Cansancio | Atención | Cada día: 21,6 %. Diferencia con «nunca»: −11,1 puntos | Asociación | Cálculo propio, TIMSS 2023 |
 | Hora de entrada | Sueño y ánimo | Más tarde: más sueño y mejor ánimo | Asociación | [Metaanálisis](https://pmc.ncbi.nlm.nih.gov/articles/PMC9665092/) |
 | Motivación: evolución | Atención | −0,108 DT en 1,65 años, unas −0,065 al año | Longitudinal | [Scherrer y Preckel, 2019](https://doi.org/10.3102/0034654318819127)\* |
@@ -209,8 +209,7 @@ transmiten de un día a otro.
 3. **No usar como entrada** las cifras de «Cálculo propio» marcadas como asociación. Son lo que
    el modelo debe *reproducir*: si se introducen a mano, el acierto no demuestra nada.
 
-El hambre lo ilustra bien. Los experimentos dan entre 0 y 0,1 DT, y los datos españoles muestran
-entre 0,28 y 0,44. Un buen modelo recibe un efecto pequeño y genera solo la diferencia grande, porque el
-hambre se acumula en hogares con otros problemas.
+El [prototipo](prototipo.md) muestra por qué importa: dos explicaciones opuestas del hambre
+reproducen igual de bien la diferencia observada, y solo un experimento las distingue.
 
 La mayoría de los efectos causales son de EE. UU., así que trasladarlos a España es un supuesto.
