@@ -10,6 +10,9 @@ a mayor ritmo. Otros fines de la educación quedan fuera de la medida, no de la 
 Aprender significa **saber aplicar lo aprendido a problemas nuevos**, no solo dominar los contenidos
 del curso.
 
+Se miden problemas **cercanos** (del mismo tipo, con otro contexto) e **intermedios** (combinan varios
+temas). Los lejanos quedan fuera: sería difícil atribuirlos a una ley.
+
 ## Propuesta de medida
 
 > **Aprendizaje aplicado y retenido por curso:** cuánto mejora un alumno en un curso al resolver
@@ -59,8 +62,9 @@ poder reproducirlo.
 **Instrumentos:** PISA a los 15 años y, en 4.º de Primaria, la parte de razonamiento de TIMSS, que
 incluye situaciones poco familiares. Los contenidos (parte de «conocer») se miden aparte, como control.
 
-**Riesgo que hay que declarar:** esta definición se parece al enfoque por competencias de la LOMLOE.
-La LOE y la LOMCE también las incluían\*, pero conviene fijar la medida antes de ver resultados.
+**¿Favorece a la LOMLOE?** Menos de lo que parece: la LOMCE ya definía las competencias como «aplicar de
+forma integrada los contenidos» para resolver «problemas complejos» ([artículo 6](ley.md)). Aun así,
+conviene fijar la medida antes de ver resultados.
 
 ## Por qué medir lo que se conserva
 
@@ -113,9 +117,7 @@ y en las oportunidades de practicar. Después, probar qué cambia si la velocida
 
 ## Por decidir
 
-1. ¿Cómo de nuevo es un problema «nuevo»? ¿El mismo tipo con otro contexto, o una situación que
-   exige combinar temas?
-2. ¿Cuánto tiempo después se mide lo que se conserva?
-3. ¿Qué materias entran primero?
+1. ¿Cuánto tiempo después se mide lo que se conserva?
+2. ¿Qué materias entran primero?
 
 \* Visto solo en el resumen de un buscador.
