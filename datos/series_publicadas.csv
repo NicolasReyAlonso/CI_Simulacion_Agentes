@@ -1,0 +1,21 @@
+serie,materia,unidad,anio,valor,fuente
+PIRLS 4.º Primaria,lectura,puntos,2006,513,INEE infografía PIRLS 2021
+PIRLS 4.º Primaria,lectura,puntos,2011,513,INEE infografía PIRLS 2021
+PIRLS 4.º Primaria,lectura,puntos,2016,528,INEE infografía PIRLS 2021
+PIRLS 4.º Primaria,lectura,puntos,2021,521,INEE infografía PIRLS 2021
+TIMSS 4.º Primaria,matematicas,puntos,2011,482,INEE infografía TIMSS 2023
+TIMSS 4.º Primaria,matematicas,puntos,2015,505,INEE infografía TIMSS 2023
+TIMSS 4.º Primaria,matematicas,puntos,2019,502,INEE infografía TIMSS 2023
+TIMSS 4.º Primaria,matematicas,puntos,2023,498,INEE infografía TIMSS 2023
+TIMSS 4.º Primaria,ciencias,puntos,2011,505,INEE infografía TIMSS 2023
+TIMSS 4.º Primaria,ciencias,puntos,2015,518,INEE infografía TIMSS 2023
+TIMSS 4.º Primaria,ciencias,puntos,2019,511,INEE infografía TIMSS 2023
+TIMSS 4.º Primaria,ciencias,puntos,2023,504,INEE infografía TIMSS 2023
+PISA media,matematicas,puntos,2025,457,INEE infografía PISA 2025
+PISA media,lectura,puntos,2025,451,INEE infografía PISA 2025
+PISA media,ciencias,puntos,2025,477,INEE infografía PISA 2025
+PISA nivel 2 o más,matematicas,%,2025,67,OCDE nota de país PISA 2025
+PISA nivel 2 o más,lectura,%,2025,68,OCDE nota de país PISA 2025
+PISA nivel 2 o más,ciencias,%,2025,76,OCDE nota de país PISA 2025
+PISA brecha entre cuartiles ESCS,ciencias,puntos,2025,71,OCDE nota de país PISA 2025
+PISA varianza explicada por ESCS,ciencias,%,2025,9,OCDE nota de país PISA 2025

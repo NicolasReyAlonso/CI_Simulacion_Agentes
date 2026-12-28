@@ -1,0 +1,1201 @@
+curso,sexo,territorio,edad,tasa_idoneidad
+2012-13,ambos,Andalucía,8,93.6
+2012-13,ambos,Andalucía,10,89.0
+2012-13,ambos,Andalucía,12,83.6
+2012-13,ambos,Andalucía,14,66.4
+2012-13,ambos,Andalucía,15,58.0
+2012-13,ambos,Aragón,8,91.3
+2012-13,ambos,Aragón,10,86.4
+2012-13,ambos,Aragón,12,80.9
+2012-13,ambos,Aragón,14,66.9
+2012-13,ambos,Aragón,15,60.3
+2012-13,ambos,"Asturias, Principado de",8,94.6
+2012-13,ambos,"Asturias, Principado de",10,90.9
+2012-13,ambos,"Asturias, Principado de",12,86.1
+2012-13,ambos,"Asturias, Principado de",14,75.0
+2012-13,ambos,"Asturias, Principado de",15,66.7
+2012-13,ambos,"Balears, Illes",8,91.1
+2012-13,ambos,"Balears, Illes",10,85.2
+2012-13,ambos,"Balears, Illes",12,78.2
+2012-13,ambos,"Balears, Illes",14,64.8
+2012-13,ambos,"Balears, Illes",15,56.3
+2012-13,ambos,Canarias,8,93.2
+2012-13,ambos,Canarias,10,87.2
+2012-13,ambos,Canarias,12,80.0
+2012-13,ambos,Canarias,14,65.4
+2012-13,ambos,Canarias,15,57.4
+2012-13,ambos,Cantabria,8,95.4
+2012-13,ambos,Cantabria,10,92.2
+2012-13,ambos,Cantabria,12,87.9
+2012-13,ambos,Cantabria,14,71.8
+2012-13,ambos,Cantabria,15,63.3
+2012-13,ambos,Castilla y León,8,93.3
+2012-13,ambos,Castilla y León,10,88.5
+2012-13,ambos,Castilla y León,12,83.0
+2012-13,ambos,Castilla y León,14,70.9
+2012-13,ambos,Castilla y León,15,61.7
+2012-13,ambos,Castilla-La Mancha,8,91.8
+2012-13,ambos,Castilla-La Mancha,10,87.0
+2012-13,ambos,Castilla-La Mancha,12,80.4
+2012-13,ambos,Castilla-La Mancha,14,65.8
+2012-13,ambos,Castilla-La Mancha,15,56.8
+2012-13,ambos,Cataluña,8,96.2
+2012-13,ambos,Cataluña,10,94.0
+2012-13,ambos,Cataluña,12,91.2
+2012-13,ambos,Cataluña,14,79.5
+2012-13,ambos,Cataluña,15,73.7
+2012-13,ambos,Ceuta,8,91.7
+2012-13,ambos,Ceuta,10,81.9
+2012-13,ambos,Ceuta,12,76.4
+2012-13,ambos,Ceuta,14,52.4
+2012-13,ambos,Ceuta,15,39.4
+2012-13,ambos,Comunitat Valenciana,8,90.8
+2012-13,ambos,Comunitat Valenciana,10,86.7
+2012-13,ambos,Comunitat Valenciana,12,82.5
+2012-13,ambos,Comunitat Valenciana,14,68.9
+2012-13,ambos,Comunitat Valenciana,15,59.1
+2012-13,ambos,España,8,93.6
+2012-13,ambos,España,10,89.4
+2012-13,ambos,España,12,84.4
+2012-13,ambos,España,14,70.6
+2012-13,ambos,España,15,62.5
+2012-13,ambos,Extremadura,8,94.2
+2012-13,ambos,Extremadura,10,89.9
+2012-13,ambos,Extremadura,12,84.2
+2012-13,ambos,Extremadura,14,68.0
+2012-13,ambos,Extremadura,15,57.8
+2012-13,ambos,Galicia,8,94.6
+2012-13,ambos,Galicia,10,89.7
+2012-13,ambos,Galicia,12,85.2
+2012-13,ambos,Galicia,14,71.4
+2012-13,ambos,Galicia,15,63.0
+2012-13,ambos,"Madrid, Comunidad de",8,93.4
+2012-13,ambos,"Madrid, Comunidad de",10,89.2
+2012-13,ambos,"Madrid, Comunidad de",12,84.1
+2012-13,ambos,"Madrid, Comunidad de",14,72.2
+2012-13,ambos,"Madrid, Comunidad de",15,63.1
+2012-13,ambos,Melilla,8,93.8
+2012-13,ambos,Melilla,10,86.8
+2012-13,ambos,Melilla,12,84.7
+2012-13,ambos,Melilla,14,58.0
+2012-13,ambos,Melilla,15,46.9
+2012-13,ambos,"Murcia, Región de",8,92.0
+2012-13,ambos,"Murcia, Región de",10,87.0
+2012-13,ambos,"Murcia, Región de",12,79.1
+2012-13,ambos,"Murcia, Región de",14,63.9
+2012-13,ambos,"Murcia, Región de",15,55.6
+2012-13,ambos,"Navarra, Comunidad Foral de",8,94.5
+2012-13,ambos,"Navarra, Comunidad Foral de",10,89.6
+2012-13,ambos,"Navarra, Comunidad Foral de",12,84.5
+2012-13,ambos,"Navarra, Comunidad Foral de",14,74.8
+2012-13,ambos,"Navarra, Comunidad Foral de",15,68.9
+2012-13,ambos,País Vasco,8,94.5
+2012-13,ambos,País Vasco,10,90.9
+2012-13,ambos,País Vasco,12,87.2
+2012-13,ambos,País Vasco,14,77.6
+2012-13,ambos,País Vasco,15,72.8
+2012-13,ambos,"Rioja, La",8,94.9
+2012-13,ambos,"Rioja, La",10,91.5
+2012-13,ambos,"Rioja, La",12,87.0
+2012-13,ambos,"Rioja, La",14,70.1
+2012-13,ambos,"Rioja, La",15,59.1
+2012-13,hombres,Andalucía,8,92.6
+2012-13,hombres,Andalucía,10,87.3
+2012-13,hombres,Andalucía,12,80.9
+2012-13,hombres,Andalucía,14,61.8
+2012-13,hombres,Andalucía,15,53.1
+2012-13,hombres,Aragón,8,90.2
+2012-13,hombres,Aragón,10,84.6
+2012-13,hombres,Aragón,12,78.6
+2012-13,hombres,Aragón,14,64.0
+2012-13,hombres,Aragón,15,55.7
+2012-13,hombres,"Asturias, Principado de",8,93.9
+2012-13,hombres,"Asturias, Principado de",10,90.2
+2012-13,hombres,"Asturias, Principado de",12,84.5
+2012-13,hombres,"Asturias, Principado de",14,71.6
+2012-13,hombres,"Asturias, Principado de",15,63.3
+2012-13,hombres,"Balears, Illes",8,90.4
+2012-13,hombres,"Balears, Illes",10,83.8
+2012-13,hombres,"Balears, Illes",12,74.2
+2012-13,hombres,"Balears, Illes",14,60.1
+2012-13,hombres,"Balears, Illes",15,51.3
+2012-13,hombres,Canarias,8,91.8
+2012-13,hombres,Canarias,10,85.0
+2012-13,hombres,Canarias,12,75.9
+2012-13,hombres,Canarias,14,60.1
+2012-13,hombres,Canarias,15,51.2
+2012-13,hombres,Cantabria,8,94.7
+2012-13,hombres,Cantabria,10,90.8
+2012-13,hombres,Cantabria,12,86.2
+2012-13,hombres,Cantabria,14,69.7
+2012-13,hombres,Cantabria,15,58.8
+2012-13,hombres,Castilla y León,8,92.4
+2012-13,hombres,Castilla y León,10,87.1
+2012-13,hombres,Castilla y León,12,80.4
+2012-13,hombres,Castilla y León,14,66.9
+2012-13,hombres,Castilla y León,15,57.2
+2012-13,hombres,Castilla-La Mancha,8,90.8
+2012-13,hombres,Castilla-La Mancha,10,85.2
+2012-13,hombres,Castilla-La Mancha,12,77.7
+2012-13,hombres,Castilla-La Mancha,14,61.1
+2012-13,hombres,Castilla-La Mancha,15,52.1
+2012-13,hombres,Cataluña,8,95.5
+2012-13,hombres,Cataluña,10,93.1
+2012-13,hombres,Cataluña,12,89.9
+2012-13,hombres,Cataluña,14,76.0
+2012-13,hombres,Cataluña,15,69.6
+2012-13,hombres,Ceuta,8,91.2
+2012-13,hombres,Ceuta,10,76.9
+2012-13,hombres,Ceuta,12,71.9
+2012-13,hombres,Ceuta,14,47.6
+2012-13,hombres,Ceuta,15,34.7
+2012-13,hombres,Comunitat Valenciana,8,90.3
+2012-13,hombres,Comunitat Valenciana,10,85.3
+2012-13,hombres,Comunitat Valenciana,12,80.1
+2012-13,hombres,Comunitat Valenciana,14,64.7
+2012-13,hombres,Comunitat Valenciana,15,54.2
+2012-13,hombres,España,8,92.7
+2012-13,hombres,España,10,87.9
+2012-13,hombres,España,12,82.1
+2012-13,hombres,España,14,66.5
+2012-13,hombres,España,15,57.9
+2012-13,hombres,Extremadura,8,93.3
+2012-13,hombres,Extremadura,10,87.8
+2012-13,hombres,Extremadura,12,80.7
+2012-13,hombres,Extremadura,14,63.1
+2012-13,hombres,Extremadura,15,52.5
+2012-13,hombres,Galicia,8,93.6
+2012-13,hombres,Galicia,10,88.0
+2012-13,hombres,Galicia,12,82.7
+2012-13,hombres,Galicia,14,67.0
+2012-13,hombres,Galicia,15,57.2
+2012-13,hombres,"Madrid, Comunidad de",8,92.7
+2012-13,hombres,"Madrid, Comunidad de",10,87.9
+2012-13,hombres,"Madrid, Comunidad de",12,82.3
+2012-13,hombres,"Madrid, Comunidad de",14,69.1
+2012-13,hombres,"Madrid, Comunidad de",15,59.4
+2012-13,hombres,Melilla,8,91.8
+2012-13,hombres,Melilla,10,83.4
+2012-13,hombres,Melilla,12,81.8
+2012-13,hombres,Melilla,14,53.4
+2012-13,hombres,Melilla,15,43.6
+2012-13,hombres,"Murcia, Región de",8,90.7
+2012-13,hombres,"Murcia, Región de",10,85.4
+2012-13,hombres,"Murcia, Región de",12,75.8
+2012-13,hombres,"Murcia, Región de",14,58.7
+2012-13,hombres,"Murcia, Región de",15,51.4
+2012-13,hombres,"Navarra, Comunidad Foral de",8,93.8
+2012-13,hombres,"Navarra, Comunidad Foral de",10,88.7
+2012-13,hombres,"Navarra, Comunidad Foral de",12,82.5
+2012-13,hombres,"Navarra, Comunidad Foral de",14,71.1
+2012-13,hombres,"Navarra, Comunidad Foral de",15,63.6
+2012-13,hombres,País Vasco,8,93.7
+2012-13,hombres,País Vasco,10,89.2
+2012-13,hombres,País Vasco,12,85.3
+2012-13,hombres,País Vasco,14,74.0
+2012-13,hombres,País Vasco,15,68.2
+2012-13,hombres,"Rioja, La",8,94.9
+2012-13,hombres,"Rioja, La",10,90.9
+2012-13,hombres,"Rioja, La",12,86.7
+2012-13,hombres,"Rioja, La",14,67.4
+2012-13,hombres,"Rioja, La",15,53.9
+2012-13,mujeres,Andalucía,8,94.7
+2012-13,mujeres,Andalucía,10,90.7
+2012-13,mujeres,Andalucía,12,86.5
+2012-13,mujeres,Andalucía,14,71.2
+2012-13,mujeres,Andalucía,15,63.1
+2012-13,mujeres,Aragón,8,92.3
+2012-13,mujeres,Aragón,10,88.3
+2012-13,mujeres,Aragón,12,83.5
+2012-13,mujeres,Aragón,14,70.1
+2012-13,mujeres,Aragón,15,65.0
+2012-13,mujeres,"Asturias, Principado de",8,95.4
+2012-13,mujeres,"Asturias, Principado de",10,91.6
+2012-13,mujeres,"Asturias, Principado de",12,87.8
+2012-13,mujeres,"Asturias, Principado de",14,78.6
+2012-13,mujeres,"Asturias, Principado de",15,70.5
+2012-13,mujeres,"Balears, Illes",8,92.1
+2012-13,mujeres,"Balears, Illes",10,86.9
+2012-13,mujeres,"Balears, Illes",12,82.5
+2012-13,mujeres,"Balears, Illes",14,69.8
+2012-13,mujeres,"Balears, Illes",15,61.6
+2012-13,mujeres,Canarias,8,94.7
+2012-13,mujeres,Canarias,10,89.5
+2012-13,mujeres,Canarias,12,84.2
+2012-13,mujeres,Canarias,14,71.0
+2012-13,mujeres,Canarias,15,63.6
+2012-13,mujeres,Cantabria,8,96.2
+2012-13,mujeres,Cantabria,10,93.6
+2012-13,mujeres,Cantabria,12,89.7
+2012-13,mujeres,Cantabria,14,74.2
+2012-13,mujeres,Cantabria,15,68.3
+2012-13,mujeres,Castilla y León,8,94.3
+2012-13,mujeres,Castilla y León,10,90.1
+2012-13,mujeres,Castilla y León,12,85.8
+2012-13,mujeres,Castilla y León,14,75.2
+2012-13,mujeres,Castilla y León,15,66.5
+2012-13,mujeres,Castilla-La Mancha,8,92.9
+2012-13,mujeres,Castilla-La Mancha,10,88.8
+2012-13,mujeres,Castilla-La Mancha,12,83.3
+2012-13,mujeres,Castilla-La Mancha,14,70.8
+2012-13,mujeres,Castilla-La Mancha,15,61.6
+2012-13,mujeres,Cataluña,8,96.8
+2012-13,mujeres,Cataluña,10,94.9
+2012-13,mujeres,Cataluña,12,92.4
+2012-13,mujeres,Cataluña,14,83.2
+2012-13,mujeres,Cataluña,15,78.0
+2012-13,mujeres,Ceuta,8,92.3
+2012-13,mujeres,Ceuta,10,87.1
+2012-13,mujeres,Ceuta,12,80.8
+2012-13,mujeres,Ceuta,14,57.8
+2012-13,mujeres,Ceuta,15,44.5
+2012-13,mujeres,Comunitat Valenciana,8,91.4
+2012-13,mujeres,Comunitat Valenciana,10,88.2
+2012-13,mujeres,Comunitat Valenciana,12,84.9
+2012-13,mujeres,Comunitat Valenciana,14,73.2
+2012-13,mujeres,Comunitat Valenciana,15,64.2
+2012-13,mujeres,España,8,94.5
+2012-13,mujeres,España,10,90.9
+2012-13,mujeres,España,12,86.9
+2012-13,mujeres,España,14,74.9
+2012-13,mujeres,España,15,67.3
+2012-13,mujeres,Extremadura,8,95.0
+2012-13,mujeres,Extremadura,10,92.2
+2012-13,mujeres,Extremadura,12,87.9
+2012-13,mujeres,Extremadura,14,73.3
+2012-13,mujeres,Extremadura,15,63.6
+2012-13,mujeres,Galicia,8,95.7
+2012-13,mujeres,Galicia,10,91.6
+2012-13,mujeres,Galicia,12,87.8
+2012-13,mujeres,Galicia,14,76.1
+2012-13,mujeres,Galicia,15,69.0
+2012-13,mujeres,"Madrid, Comunidad de",8,94.2
+2012-13,mujeres,"Madrid, Comunidad de",10,90.5
+2012-13,mujeres,"Madrid, Comunidad de",12,86.0
+2012-13,mujeres,"Madrid, Comunidad de",14,75.4
+2012-13,mujeres,"Madrid, Comunidad de",15,67.1
+2012-13,mujeres,Melilla,8,95.7
+2012-13,mujeres,Melilla,10,90.5
+2012-13,mujeres,Melilla,12,88.1
+2012-13,mujeres,Melilla,14,62.8
+2012-13,mujeres,Melilla,15,50.4
+2012-13,mujeres,"Murcia, Región de",8,93.5
+2012-13,mujeres,"Murcia, Región de",10,88.8
+2012-13,mujeres,"Murcia, Región de",12,82.8
+2012-13,mujeres,"Murcia, Región de",14,69.4
+2012-13,mujeres,"Murcia, Región de",15,60.0
+2012-13,mujeres,"Navarra, Comunidad Foral de",8,95.3
+2012-13,mujeres,"Navarra, Comunidad Foral de",10,90.6
+2012-13,mujeres,"Navarra, Comunidad Foral de",12,86.6
+2012-13,mujeres,"Navarra, Comunidad Foral de",14,78.7
+2012-13,mujeres,"Navarra, Comunidad Foral de",15,74.6
+2012-13,mujeres,País Vasco,8,95.3
+2012-13,mujeres,País Vasco,10,92.6
+2012-13,mujeres,País Vasco,12,89.2
+2012-13,mujeres,País Vasco,14,81.6
+2012-13,mujeres,País Vasco,15,77.6
+2012-13,mujeres,"Rioja, La",8,95.0
+2012-13,mujeres,"Rioja, La",10,92.1
+2012-13,mujeres,"Rioja, La",12,87.4
+2012-13,mujeres,"Rioja, La",14,72.9
+2012-13,mujeres,"Rioja, La",15,64.6
+2013-14,ambos,Andalucía,8,93.9
+2013-14,ambos,Andalucía,10,89.6
+2013-14,ambos,Andalucía,12,84.7
+2013-14,ambos,Andalucía,14,67.5
+2013-14,ambos,Andalucía,15,59.6
+2013-14,ambos,Aragón,8,93.6
+2013-14,ambos,Aragón,10,87.3
+2013-14,ambos,Aragón,12,81.9
+2013-14,ambos,Aragón,14,66.5
+2013-14,ambos,Aragón,15,60.2
+2013-14,ambos,"Asturias, Principado de",8,94.7
+2013-14,ambos,"Asturias, Principado de",10,90.8
+2013-14,ambos,"Asturias, Principado de",12,86.7
+2013-14,ambos,"Asturias, Principado de",14,75.7
+2013-14,ambos,"Asturias, Principado de",15,69.2
+2013-14,ambos,"Balears, Illes",8,92.1
+2013-14,ambos,"Balears, Illes",10,85.9
+2013-14,ambos,"Balears, Illes",12,79.4
+2013-14,ambos,"Balears, Illes",14,65.9
+2013-14,ambos,"Balears, Illes",15,57.0
+2013-14,ambos,Canarias,8,93.3
+2013-14,ambos,Canarias,10,87.2
+2013-14,ambos,Canarias,12,80.6
+2013-14,ambos,Canarias,14,66.2
+2013-14,ambos,Canarias,15,57.4
+2013-14,ambos,Cantabria,8,94.0
+2013-14,ambos,Cantabria,10,90.4
+2013-14,ambos,Cantabria,12,86.0
+2013-14,ambos,Cantabria,14,73.9
+2013-14,ambos,Cantabria,15,64.0
+2013-14,ambos,Castilla y León,8,91.3
+2013-14,ambos,Castilla y León,10,88.6
+2013-14,ambos,Castilla y León,12,83.7
+2013-14,ambos,Castilla y León,14,70.3
+2013-14,ambos,Castilla y León,15,63.1
+2013-14,ambos,Castilla-La Mancha,8,92.5
+2013-14,ambos,Castilla-La Mancha,10,87.0
+2013-14,ambos,Castilla-La Mancha,12,81.3
+2013-14,ambos,Castilla-La Mancha,14,65.3
+2013-14,ambos,Castilla-La Mancha,15,58.0
+2013-14,ambos,Cataluña,8,96.3
+2013-14,ambos,Cataluña,10,94.1
+2013-14,ambos,Cataluña,12,91.7
+2013-14,ambos,Cataluña,14,81.1
+2013-14,ambos,Cataluña,15,75.1
+2013-14,ambos,Ceuta,8,91.4
+2013-14,ambos,Ceuta,10,84.7
+2013-14,ambos,Ceuta,12,77.1
+2013-14,ambos,Ceuta,14,56.7
+2013-14,ambos,Ceuta,15,43.5
+2013-14,ambos,Comunitat Valenciana,8,90.8
+2013-14,ambos,Comunitat Valenciana,10,86.7
+2013-14,ambos,Comunitat Valenciana,12,82.0
+2013-14,ambos,Comunitat Valenciana,14,67.3
+2013-14,ambos,Comunitat Valenciana,15,60.1
+2013-14,ambos,España,8,93.7
+2013-14,ambos,España,10,89.5
+2013-14,ambos,España,12,84.9
+2013-14,ambos,España,14,71.0
+2013-14,ambos,España,15,63.6
+2013-14,ambos,Extremadura,8,94.1
+2013-14,ambos,Extremadura,10,89.6
+2013-14,ambos,Extremadura,12,84.5
+2013-14,ambos,Extremadura,14,68.7
+2013-14,ambos,Extremadura,15,60.2
+2013-14,ambos,Galicia,8,94.5
+2013-14,ambos,Galicia,10,90.2
+2013-14,ambos,Galicia,12,85.7
+2013-14,ambos,Galicia,14,71.9
+2013-14,ambos,Galicia,15,63.1
+2013-14,ambos,"Madrid, Comunidad de",8,93.7
+2013-14,ambos,"Madrid, Comunidad de",10,89.4
+2013-14,ambos,"Madrid, Comunidad de",12,84.6
+2013-14,ambos,"Madrid, Comunidad de",14,72.5
+2013-14,ambos,"Madrid, Comunidad de",15,64.8
+2013-14,ambos,Melilla,8,96.1
+2013-14,ambos,Melilla,10,86.0
+2013-14,ambos,Melilla,12,79.8
+2013-14,ambos,Melilla,14,55.4
+2013-14,ambos,Melilla,15,47.9
+2013-14,ambos,"Murcia, Región de",8,91.9
+2013-14,ambos,"Murcia, Región de",10,85.4
+2013-14,ambos,"Murcia, Región de",12,79.6
+2013-14,ambos,"Murcia, Región de",14,63.5
+2013-14,ambos,"Murcia, Región de",15,54.6
+2013-14,ambos,"Navarra, Comunidad Foral de",8,94.2
+2013-14,ambos,"Navarra, Comunidad Foral de",10,90.0
+2013-14,ambos,"Navarra, Comunidad Foral de",12,85.7
+2013-14,ambos,"Navarra, Comunidad Foral de",14,76.6
+2013-14,ambos,"Navarra, Comunidad Foral de",15,69.3
+2013-14,ambos,País Vasco,8,94.4
+2013-14,ambos,País Vasco,10,90.5
+2013-14,ambos,País Vasco,12,86.8
+2013-14,ambos,País Vasco,14,77.2
+2013-14,ambos,País Vasco,15,72.6
+2013-14,ambos,"Rioja, La",8,95.6
+2013-14,ambos,"Rioja, La",10,92.7
+2013-14,ambos,"Rioja, La",12,87.8
+2013-14,ambos,"Rioja, La",14,69.3
+2013-14,ambos,"Rioja, La",15,61.5
+2013-14,hombres,Andalucía,8,92.9
+2013-14,hombres,Andalucía,10,87.9
+2013-14,hombres,Andalucía,12,82.1
+2013-14,hombres,Andalucía,14,63.3
+2013-14,hombres,Andalucía,15,54.5
+2013-14,hombres,Aragón,8,93.2
+2013-14,hombres,Aragón,10,86.0
+2013-14,hombres,Aragón,12,79.8
+2013-14,hombres,Aragón,14,64.1
+2013-14,hombres,Aragón,15,56.8
+2013-14,hombres,"Asturias, Principado de",8,94.0
+2013-14,hombres,"Asturias, Principado de",10,89.5
+2013-14,hombres,"Asturias, Principado de",12,85.0
+2013-14,hombres,"Asturias, Principado de",14,71.7
+2013-14,hombres,"Asturias, Principado de",15,64.8
+2013-14,hombres,"Balears, Illes",8,91.2
+2013-14,hombres,"Balears, Illes",10,83.9
+2013-14,hombres,"Balears, Illes",12,76.2
+2013-14,hombres,"Balears, Illes",14,61.0
+2013-14,hombres,"Balears, Illes",15,51.2
+2013-14,hombres,Canarias,8,92.2
+2013-14,hombres,Canarias,10,84.9
+2013-14,hombres,Canarias,12,76.9
+2013-14,hombres,Canarias,14,61.1
+2013-14,hombres,Canarias,15,52.2
+2013-14,hombres,Cantabria,8,93.1
+2013-14,hombres,Cantabria,10,88.7
+2013-14,hombres,Cantabria,12,84.3
+2013-14,hombres,Cantabria,14,70.1
+2013-14,hombres,Cantabria,15,61.8
+2013-14,hombres,Castilla y León,8,92.4
+2013-14,hombres,Castilla y León,10,87.4
+2013-14,hombres,Castilla y León,12,81.3
+2013-14,hombres,Castilla y León,14,66.0
+2013-14,hombres,Castilla y León,15,58.7
+2013-14,hombres,Castilla-La Mancha,8,91.5
+2013-14,hombres,Castilla-La Mancha,10,85.6
+2013-14,hombres,Castilla-La Mancha,12,78.3
+2013-14,hombres,Castilla-La Mancha,14,61.0
+2013-14,hombres,Castilla-La Mancha,15,52.4
+2013-14,hombres,Cataluña,8,95.7
+2013-14,hombres,Cataluña,10,93.3
+2013-14,hombres,Cataluña,12,90.5
+2013-14,hombres,Cataluña,14,77.5
+2013-14,hombres,Cataluña,15,70.9
+2013-14,hombres,Ceuta,8,90.9
+2013-14,hombres,Ceuta,10,83.1
+2013-14,hombres,Ceuta,12,73.0
+2013-14,hombres,Ceuta,14,51.9
+2013-14,hombres,Ceuta,15,38.0
+2013-14,hombres,Comunitat Valenciana,8,89.9
+2013-14,hombres,Comunitat Valenciana,10,85.5
+2013-14,hombres,Comunitat Valenciana,12,79.8
+2013-14,hombres,Comunitat Valenciana,14,63.4
+2013-14,hombres,Comunitat Valenciana,15,55.2
+2013-14,hombres,España,8,92.9
+2013-14,hombres,España,10,88.2
+2013-14,hombres,España,12,82.7
+2013-14,hombres,España,14,67.0
+2013-14,hombres,España,15,59.0
+2013-14,hombres,Extremadura,8,93.1
+2013-14,hombres,Extremadura,10,87.8
+2013-14,hombres,Extremadura,12,81.7
+2013-14,hombres,Extremadura,14,63.0
+2013-14,hombres,Extremadura,15,55.2
+2013-14,hombres,Galicia,8,93.3
+2013-14,hombres,Galicia,10,88.6
+2013-14,hombres,Galicia,12,83.1
+2013-14,hombres,Galicia,14,67.0
+2013-14,hombres,Galicia,15,58.1
+2013-14,hombres,"Madrid, Comunidad de",8,93.0
+2013-14,hombres,"Madrid, Comunidad de",10,88.5
+2013-14,hombres,"Madrid, Comunidad de",12,82.9
+2013-14,hombres,"Madrid, Comunidad de",14,69.0
+2013-14,hombres,"Madrid, Comunidad de",15,61.0
+2013-14,hombres,Melilla,8,95.0
+2013-14,hombres,Melilla,10,84.2
+2013-14,hombres,Melilla,12,78.4
+2013-14,hombres,Melilla,14,48.9
+2013-14,hombres,Melilla,15,43.5
+2013-14,hombres,"Murcia, Región de",8,90.5
+2013-14,hombres,"Murcia, Región de",10,83.5
+2013-14,hombres,"Murcia, Región de",12,76.9
+2013-14,hombres,"Murcia, Región de",14,59.3
+2013-14,hombres,"Murcia, Región de",15,49.4
+2013-14,hombres,"Navarra, Comunidad Foral de",8,93.8
+2013-14,hombres,"Navarra, Comunidad Foral de",10,88.6
+2013-14,hombres,"Navarra, Comunidad Foral de",12,83.9
+2013-14,hombres,"Navarra, Comunidad Foral de",14,73.2
+2013-14,hombres,"Navarra, Comunidad Foral de",15,65.1
+2013-14,hombres,País Vasco,8,93.4
+2013-14,hombres,País Vasco,10,89.3
+2013-14,hombres,País Vasco,12,84.7
+2013-14,hombres,País Vasco,14,73.1
+2013-14,hombres,País Vasco,15,68.2
+2013-14,hombres,"Rioja, La",8,95.6
+2013-14,hombres,"Rioja, La",10,91.6
+2013-14,hombres,"Rioja, La",12,85.3
+2013-14,hombres,"Rioja, La",14,65.0
+2013-14,hombres,"Rioja, La",15,57.9
+2013-14,mujeres,Andalucía,8,94.9
+2013-14,mujeres,Andalucía,10,91.2
+2013-14,mujeres,Andalucía,12,87.4
+2013-14,mujeres,Andalucía,14,71.9
+2013-14,mujeres,Andalucía,15,65.1
+2013-14,mujeres,Aragón,8,94.0
+2013-14,mujeres,Aragón,10,88.7
+2013-14,mujeres,Aragón,12,84.2
+2013-14,mujeres,Aragón,14,69.0
+2013-14,mujeres,Aragón,15,64.0
+2013-14,mujeres,"Asturias, Principado de",8,95.3
+2013-14,mujeres,"Asturias, Principado de",10,92.1
+2013-14,mujeres,"Asturias, Principado de",12,88.6
+2013-14,mujeres,"Asturias, Principado de",14,80.0
+2013-14,mujeres,"Asturias, Principado de",15,73.6
+2013-14,mujeres,"Balears, Illes",8,93.1
+2013-14,mujeres,"Balears, Illes",10,88.2
+2013-14,mujeres,"Balears, Illes",12,82.7
+2013-14,mujeres,"Balears, Illes",14,71.1
+2013-14,mujeres,"Balears, Illes",15,63.2
+2013-14,mujeres,Canarias,8,94.4
+2013-14,mujeres,Canarias,10,89.7
+2013-14,mujeres,Canarias,12,84.6
+2013-14,mujeres,Canarias,14,71.6
+2013-14,mujeres,Canarias,15,63.0
+2013-14,mujeres,Cantabria,8,95.0
+2013-14,mujeres,Cantabria,10,92.2
+2013-14,mujeres,Cantabria,12,87.8
+2013-14,mujeres,Cantabria,14,78.1
+2013-14,mujeres,Cantabria,15,66.3
+2013-14,mujeres,Castilla y León,8,90.2
+2013-14,mujeres,Castilla y León,10,89.9
+2013-14,mujeres,Castilla y León,12,86.3
+2013-14,mujeres,Castilla y León,14,74.7
+2013-14,mujeres,Castilla y León,15,67.8
+2013-14,mujeres,Castilla-La Mancha,8,93.6
+2013-14,mujeres,Castilla-La Mancha,10,88.5
+2013-14,mujeres,Castilla-La Mancha,12,84.5
+2013-14,mujeres,Castilla-La Mancha,14,69.9
+2013-14,mujeres,Castilla-La Mancha,15,63.9
+2013-14,mujeres,Cataluña,8,96.8
+2013-14,mujeres,Cataluña,10,94.9
+2013-14,mujeres,Cataluña,12,93.1
+2013-14,mujeres,Cataluña,14,84.9
+2013-14,mujeres,Cataluña,15,79.7
+2013-14,mujeres,Ceuta,8,91.9
+2013-14,mujeres,Ceuta,10,86.6
+2013-14,mujeres,Ceuta,12,81.5
+2013-14,mujeres,Ceuta,14,61.5
+2013-14,mujeres,Ceuta,15,50.0
+2013-14,mujeres,Comunitat Valenciana,8,91.8
+2013-14,mujeres,Comunitat Valenciana,10,87.9
+2013-14,mujeres,Comunitat Valenciana,12,84.2
+2013-14,mujeres,Comunitat Valenciana,14,71.3
+2013-14,mujeres,Comunitat Valenciana,15,65.2
+2013-14,mujeres,España,8,94.5
+2013-14,mujeres,España,10,90.9
+2013-14,mujeres,España,12,87.3
+2013-14,mujeres,España,14,75.3
+2013-14,mujeres,España,15,68.5
+2013-14,mujeres,Extremadura,8,95.1
+2013-14,mujeres,Extremadura,10,91.7
+2013-14,mujeres,Extremadura,12,87.4
+2013-14,mujeres,Extremadura,14,74.6
+2013-14,mujeres,Extremadura,15,65.7
+2013-14,mujeres,Galicia,8,95.8
+2013-14,mujeres,Galicia,10,92.0
+2013-14,mujeres,Galicia,12,88.4
+2013-14,mujeres,Galicia,14,77.1
+2013-14,mujeres,Galicia,15,68.4
+2013-14,mujeres,"Madrid, Comunidad de",8,94.4
+2013-14,mujeres,"Madrid, Comunidad de",10,90.4
+2013-14,mujeres,"Madrid, Comunidad de",12,86.3
+2013-14,mujeres,"Madrid, Comunidad de",14,76.1
+2013-14,mujeres,"Madrid, Comunidad de",15,68.8
+2013-14,mujeres,Melilla,8,97.2
+2013-14,mujeres,Melilla,10,87.8
+2013-14,mujeres,Melilla,12,81.2
+2013-14,mujeres,Melilla,14,62.5
+2013-14,mujeres,Melilla,15,52.6
+2013-14,mujeres,"Murcia, Región de",8,93.3
+2013-14,mujeres,"Murcia, Región de",10,87.4
+2013-14,mujeres,"Murcia, Región de",12,82.4
+2013-14,mujeres,"Murcia, Región de",14,67.8
+2013-14,mujeres,"Murcia, Región de",15,60.2
+2013-14,mujeres,"Navarra, Comunidad Foral de",8,94.6
+2013-14,mujeres,"Navarra, Comunidad Foral de",10,91.4
+2013-14,mujeres,"Navarra, Comunidad Foral de",12,87.6
+2013-14,mujeres,"Navarra, Comunidad Foral de",14,80.1
+2013-14,mujeres,"Navarra, Comunidad Foral de",15,73.8
+2013-14,mujeres,País Vasco,8,95.5
+2013-14,mujeres,País Vasco,10,91.8
+2013-14,mujeres,País Vasco,12,89.1
+2013-14,mujeres,País Vasco,14,81.5
+2013-14,mujeres,País Vasco,15,77.4
+2013-14,mujeres,"Rioja, La",8,95.7
+2013-14,mujeres,"Rioja, La",10,93.9
+2013-14,mujeres,"Rioja, La",12,90.4
+2013-14,mujeres,"Rioja, La",14,73.7
+2013-14,mujeres,"Rioja, La",15,65.1
+2022-23,ambos,Andalucía,8,93.2
+2022-23,ambos,Andalucía,10,91.1
+2022-23,ambos,Andalucía,12,87.9
+2022-23,ambos,Andalucía,14,73.5
+2022-23,ambos,Andalucía,15,70.0
+2022-23,ambos,Aragón,8,91.9
+2022-23,ambos,Aragón,10,88.2
+2022-23,ambos,Aragón,12,84.7
+2022-23,ambos,Aragón,14,73.3
+2022-23,ambos,Aragón,15,73.8
+2022-23,ambos,"Asturias, Principado de",8,96.4
+2022-23,ambos,"Asturias, Principado de",10,94.6
+2022-23,ambos,"Asturias, Principado de",12,91.3
+2022-23,ambos,"Asturias, Principado de",14,83.5
+2022-23,ambos,"Asturias, Principado de",15,78.9
+2022-23,ambos,"Balears, Illes",8,94.7
+2022-23,ambos,"Balears, Illes",10,92.2
+2022-23,ambos,"Balears, Illes",12,88.2
+2022-23,ambos,"Balears, Illes",14,76.8
+2022-23,ambos,"Balears, Illes",15,72.5
+2022-23,ambos,Canarias,8,96.2
+2022-23,ambos,Canarias,10,93.7
+2022-23,ambos,Canarias,12,89.3
+2022-23,ambos,Canarias,14,74.8
+2022-23,ambos,Canarias,15,71.8
+2022-23,ambos,Cantabria,8,94.7
+2022-23,ambos,Cantabria,10,92.6
+2022-23,ambos,Cantabria,12,89.5
+2022-23,ambos,Cantabria,14,82.8
+2022-23,ambos,Cantabria,15,77.2
+2022-23,ambos,Castilla y León,8,92.8
+2022-23,ambos,Castilla y León,10,89.4
+2022-23,ambos,Castilla y León,12,85.0
+2022-23,ambos,Castilla y León,14,75.5
+2022-23,ambos,Castilla y León,15,73.0
+2022-23,ambos,Castilla-La Mancha,8,91.7
+2022-23,ambos,Castilla-La Mancha,10,88.9
+2022-23,ambos,Castilla-La Mancha,12,83.9
+2022-23,ambos,Castilla-La Mancha,14,71.8
+2022-23,ambos,Castilla-La Mancha,15,69.3
+2022-23,ambos,Cataluña,8,98.0
+2022-23,ambos,Cataluña,10,96.6
+2022-23,ambos,Cataluña,12,95.3
+2022-23,ambos,Cataluña,14,91.0
+2022-23,ambos,Cataluña,15,88.7
+2022-23,ambos,Ceuta,8,91.4
+2022-23,ambos,Ceuta,10,85.3
+2022-23,ambos,Ceuta,12,82.0
+2022-23,ambos,Ceuta,14,63.8
+2022-23,ambos,Ceuta,15,57.2
+2022-23,ambos,Comunitat Valenciana,8,94.9
+2022-23,ambos,Comunitat Valenciana,10,92.2
+2022-23,ambos,Comunitat Valenciana,12,87.8
+2022-23,ambos,Comunitat Valenciana,14,74.7
+2022-23,ambos,Comunitat Valenciana,15,73.2
+2022-23,ambos,España,8,94.3
+2022-23,ambos,España,10,91.7
+2022-23,ambos,España,12,88.4
+2022-23,ambos,España,14,78.1
+2022-23,ambos,España,15,75.4
+2022-23,ambos,Extremadura,8,92.3
+2022-23,ambos,Extremadura,10,89.1
+2022-23,ambos,Extremadura,12,86.3
+2022-23,ambos,Extremadura,14,76.5
+2022-23,ambos,Extremadura,15,74.3
+2022-23,ambos,Galicia,8,95.2
+2022-23,ambos,Galicia,10,92.8
+2022-23,ambos,Galicia,12,89.4
+2022-23,ambos,Galicia,14,79.7
+2022-23,ambos,Galicia,15,78.1
+2022-23,ambos,"Madrid, Comunidad de",8,93.4
+2022-23,ambos,"Madrid, Comunidad de",10,89.6
+2022-23,ambos,"Madrid, Comunidad de",12,86.3
+2022-23,ambos,"Madrid, Comunidad de",14,77.2
+2022-23,ambos,"Madrid, Comunidad de",15,73.1
+2022-23,ambos,Melilla,8,91.0
+2022-23,ambos,Melilla,10,90.0
+2022-23,ambos,Melilla,12,84.7
+2022-23,ambos,Melilla,14,62.3
+2022-23,ambos,Melilla,15,61.8
+2022-23,ambos,"Murcia, Región de",8,90.9
+2022-23,ambos,"Murcia, Región de",10,87.5
+2022-23,ambos,"Murcia, Región de",12,82.3
+2022-23,ambos,"Murcia, Región de",14,71.8
+2022-23,ambos,"Murcia, Región de",15,68.8
+2022-23,ambos,"Navarra, Comunidad Foral de",8,91.8
+2022-23,ambos,"Navarra, Comunidad Foral de",10,87.7
+2022-23,ambos,"Navarra, Comunidad Foral de",12,84.4
+2022-23,ambos,"Navarra, Comunidad Foral de",14,78.8
+2022-23,ambos,"Navarra, Comunidad Foral de",15,76.8
+2022-23,ambos,País Vasco,8,94.1
+2022-23,ambos,País Vasco,10,91.0
+2022-23,ambos,País Vasco,12,88.6
+2022-23,ambos,País Vasco,14,81.3
+2022-23,ambos,País Vasco,15,80.0
+2022-23,ambos,"Rioja, La",8,91.1
+2022-23,ambos,"Rioja, La",10,86.9
+2022-23,ambos,"Rioja, La",12,82.2
+2022-23,ambos,"Rioja, La",14,68.4
+2022-23,ambos,"Rioja, La",15,71.4
+2022-23,hombres,Andalucía,8,92.4
+2022-23,hombres,Andalucía,10,89.8
+2022-23,hombres,Andalucía,12,86.1
+2022-23,hombres,Andalucía,14,69.8
+2022-23,hombres,Andalucía,15,66.2
+2022-23,hombres,Aragón,8,91.0
+2022-23,hombres,Aragón,10,86.6
+2022-23,hombres,Aragón,12,82.7
+2022-23,hombres,Aragón,14,69.4
+2022-23,hombres,Aragón,15,70.8
+2022-23,hombres,"Asturias, Principado de",8,96.0
+2022-23,hombres,"Asturias, Principado de",10,93.9
+2022-23,hombres,"Asturias, Principado de",12,90.3
+2022-23,hombres,"Asturias, Principado de",14,81.4
+2022-23,hombres,"Asturias, Principado de",15,76.2
+2022-23,hombres,"Balears, Illes",8,94.2
+2022-23,hombres,"Balears, Illes",10,91.2
+2022-23,hombres,"Balears, Illes",12,86.8
+2022-23,hombres,"Balears, Illes",14,73.4
+2022-23,hombres,"Balears, Illes",15,69.2
+2022-23,hombres,Canarias,8,95.7
+2022-23,hombres,Canarias,10,92.6
+2022-23,hombres,Canarias,12,87.4
+2022-23,hombres,Canarias,14,71.0
+2022-23,hombres,Canarias,15,68.2
+2022-23,hombres,Cantabria,8,94.1
+2022-23,hombres,Cantabria,10,91.6
+2022-23,hombres,Cantabria,12,88.4
+2022-23,hombres,Cantabria,14,80.2
+2022-23,hombres,Cantabria,15,74.7
+2022-23,hombres,Castilla y León,8,92.1
+2022-23,hombres,Castilla y León,10,88.5
+2022-23,hombres,Castilla y León,12,82.9
+2022-23,hombres,Castilla y León,14,71.9
+2022-23,hombres,Castilla y León,15,70.4
+2022-23,hombres,Castilla-La Mancha,8,90.8
+2022-23,hombres,Castilla-La Mancha,10,88.0
+2022-23,hombres,Castilla-La Mancha,12,82.4
+2022-23,hombres,Castilla-La Mancha,14,68.0
+2022-23,hombres,Castilla-La Mancha,15,65.9
+2022-23,hombres,Cataluña,8,97.7
+2022-23,hombres,Cataluña,10,96.0
+2022-23,hombres,Cataluña,12,94.7
+2022-23,hombres,Cataluña,14,89.2
+2022-23,hombres,Cataluña,15,86.7
+2022-23,hombres,Ceuta,8,91.3
+2022-23,hombres,Ceuta,10,83.3
+2022-23,hombres,Ceuta,12,79.0
+2022-23,hombres,Ceuta,14,60.4
+2022-23,hombres,Ceuta,15,53.4
+2022-23,hombres,Comunitat Valenciana,8,94.3
+2022-23,hombres,Comunitat Valenciana,10,91.1
+2022-23,hombres,Comunitat Valenciana,12,86.2
+2022-23,hombres,Comunitat Valenciana,14,70.2
+2022-23,hombres,Comunitat Valenciana,15,69.5
+2022-23,hombres,España,8,93.7
+2022-23,hombres,España,10,90.7
+2022-23,hombres,España,12,86.9
+2022-23,hombres,España,14,74.8
+2022-23,hombres,España,15,72.3
+2022-23,hombres,Extremadura,8,91.3
+2022-23,hombres,Extremadura,10,88.0
+2022-23,hombres,Extremadura,12,84.5
+2022-23,hombres,Extremadura,14,72.3
+2022-23,hombres,Extremadura,15,71.2
+2022-23,hombres,Galicia,8,94.3
+2022-23,hombres,Galicia,10,92.0
+2022-23,hombres,Galicia,12,87.7
+2022-23,hombres,Galicia,14,76.3
+2022-23,hombres,Galicia,15,74.5
+2022-23,hombres,"Madrid, Comunidad de",8,92.9
+2022-23,hombres,"Madrid, Comunidad de",10,88.8
+2022-23,hombres,"Madrid, Comunidad de",12,84.9
+2022-23,hombres,"Madrid, Comunidad de",14,74.3
+2022-23,hombres,"Madrid, Comunidad de",15,70.5
+2022-23,hombres,Melilla,8,91.1
+2022-23,hombres,Melilla,10,87.5
+2022-23,hombres,Melilla,12,80.1
+2022-23,hombres,Melilla,14,55.4
+2022-23,hombres,Melilla,15,58.9
+2022-23,hombres,"Murcia, Región de",8,89.9
+2022-23,hombres,"Murcia, Región de",10,86.3
+2022-23,hombres,"Murcia, Región de",12,80.3
+2022-23,hombres,"Murcia, Región de",14,68.4
+2022-23,hombres,"Murcia, Región de",15,65.7
+2022-23,hombres,"Navarra, Comunidad Foral de",8,91.0
+2022-23,hombres,"Navarra, Comunidad Foral de",10,86.0
+2022-23,hombres,"Navarra, Comunidad Foral de",12,83.8
+2022-23,hombres,"Navarra, Comunidad Foral de",14,75.8
+2022-23,hombres,"Navarra, Comunidad Foral de",15,73.2
+2022-23,hombres,País Vasco,8,93.2
+2022-23,hombres,País Vasco,10,90.1
+2022-23,hombres,País Vasco,12,87.0
+2022-23,hombres,País Vasco,14,77.5
+2022-23,hombres,País Vasco,15,76.5
+2022-23,hombres,"Rioja, La",8,91.6
+2022-23,hombres,"Rioja, La",10,86.7
+2022-23,hombres,"Rioja, La",12,81.1
+2022-23,hombres,"Rioja, La",14,64.6
+2022-23,hombres,"Rioja, La",15,70.4
+2022-23,mujeres,Andalucía,8,94.1
+2022-23,mujeres,Andalucía,10,92.4
+2022-23,mujeres,Andalucía,12,89.9
+2022-23,mujeres,Andalucía,14,77.4
+2022-23,mujeres,Andalucía,15,74.0
+2022-23,mujeres,Aragón,8,93.0
+2022-23,mujeres,Aragón,10,89.9
+2022-23,mujeres,Aragón,12,86.9
+2022-23,mujeres,Aragón,14,77.6
+2022-23,mujeres,Aragón,15,77.0
+2022-23,mujeres,"Asturias, Principado de",8,96.9
+2022-23,mujeres,"Asturias, Principado de",10,95.3
+2022-23,mujeres,"Asturias, Principado de",12,92.3
+2022-23,mujeres,"Asturias, Principado de",14,85.7
+2022-23,mujeres,"Asturias, Principado de",15,81.7
+2022-23,mujeres,"Balears, Illes",8,95.4
+2022-23,mujeres,"Balears, Illes",10,93.4
+2022-23,mujeres,"Balears, Illes",12,89.7
+2022-23,mujeres,"Balears, Illes",14,80.7
+2022-23,mujeres,"Balears, Illes",15,76.1
+2022-23,mujeres,Canarias,8,96.8
+2022-23,mujeres,Canarias,10,94.9
+2022-23,mujeres,Canarias,12,91.2
+2022-23,mujeres,Canarias,14,78.8
+2022-23,mujeres,Canarias,15,75.7
+2022-23,mujeres,Cantabria,8,95.4
+2022-23,mujeres,Cantabria,10,93.7
+2022-23,mujeres,Cantabria,12,90.7
+2022-23,mujeres,Cantabria,14,85.5
+2022-23,mujeres,Cantabria,15,79.9
+2022-23,mujeres,Castilla y León,8,93.6
+2022-23,mujeres,Castilla y León,10,90.3
+2022-23,mujeres,Castilla y León,12,87.2
+2022-23,mujeres,Castilla y León,14,79.4
+2022-23,mujeres,Castilla y León,15,75.8
+2022-23,mujeres,Castilla-La Mancha,8,92.6
+2022-23,mujeres,Castilla-La Mancha,10,89.8
+2022-23,mujeres,Castilla-La Mancha,12,85.5
+2022-23,mujeres,Castilla-La Mancha,14,75.8
+2022-23,mujeres,Castilla-La Mancha,15,72.8
+2022-23,mujeres,Cataluña,8,98.4
+2022-23,mujeres,Cataluña,10,97.3
+2022-23,mujeres,Cataluña,12,95.9
+2022-23,mujeres,Cataluña,14,92.9
+2022-23,mujeres,Cataluña,15,90.9
+2022-23,mujeres,Ceuta,8,91.6
+2022-23,mujeres,Ceuta,10,87.3
+2022-23,mujeres,Ceuta,12,85.4
+2022-23,mujeres,Ceuta,14,67.0
+2022-23,mujeres,Ceuta,15,61.3
+2022-23,mujeres,Comunitat Valenciana,8,95.7
+2022-23,mujeres,Comunitat Valenciana,10,93.3
+2022-23,mujeres,Comunitat Valenciana,12,89.4
+2022-23,mujeres,Comunitat Valenciana,14,79.4
+2022-23,mujeres,Comunitat Valenciana,15,77.1
+2022-23,mujeres,España,8,95.0
+2022-23,mujeres,España,10,92.7
+2022-23,mujeres,España,12,90.0
+2022-23,mujeres,España,14,81.7
+2022-23,mujeres,España,15,78.7
+2022-23,mujeres,Extremadura,8,93.3
+2022-23,mujeres,Extremadura,10,90.3
+2022-23,mujeres,Extremadura,12,88.2
+2022-23,mujeres,Extremadura,14,80.9
+2022-23,mujeres,Extremadura,15,77.6
+2022-23,mujeres,Galicia,8,96.1
+2022-23,mujeres,Galicia,10,93.7
+2022-23,mujeres,Galicia,12,91.3
+2022-23,mujeres,Galicia,14,83.4
+2022-23,mujeres,Galicia,15,81.9
+2022-23,mujeres,"Madrid, Comunidad de",8,94.0
+2022-23,mujeres,"Madrid, Comunidad de",10,90.5
+2022-23,mujeres,"Madrid, Comunidad de",12,87.9
+2022-23,mujeres,"Madrid, Comunidad de",14,80.4
+2022-23,mujeres,"Madrid, Comunidad de",15,75.9
+2022-23,mujeres,Melilla,8,91.0
+2022-23,mujeres,Melilla,10,92.5
+2022-23,mujeres,Melilla,12,89.5
+2022-23,mujeres,Melilla,14,69.6
+2022-23,mujeres,Melilla,15,65.0
+2022-23,mujeres,"Murcia, Región de",8,91.9
+2022-23,mujeres,"Murcia, Región de",10,88.8
+2022-23,mujeres,"Murcia, Región de",12,84.6
+2022-23,mujeres,"Murcia, Región de",14,75.5
+2022-23,mujeres,"Murcia, Región de",15,72.4
+2022-23,mujeres,"Navarra, Comunidad Foral de",8,92.7
+2022-23,mujeres,"Navarra, Comunidad Foral de",10,89.5
+2022-23,mujeres,"Navarra, Comunidad Foral de",12,85.0
+2022-23,mujeres,"Navarra, Comunidad Foral de",14,82.0
+2022-23,mujeres,"Navarra, Comunidad Foral de",15,80.6
+2022-23,mujeres,País Vasco,8,95.0
+2022-23,mujeres,País Vasco,10,92.0
+2022-23,mujeres,País Vasco,12,90.4
+2022-23,mujeres,País Vasco,14,85.4
+2022-23,mujeres,País Vasco,15,83.7
+2022-23,mujeres,"Rioja, La",8,90.7
+2022-23,mujeres,"Rioja, La",10,87.1
+2022-23,mujeres,"Rioja, La",12,83.4
+2022-23,mujeres,"Rioja, La",14,72.6
+2022-23,mujeres,"Rioja, La",15,72.5
+2023-24,ambos,Andalucía,8,94.1
+2023-24,ambos,Andalucía,10,91.2
+2023-24,ambos,Andalucía,12,88.6
+2023-24,ambos,Andalucía,14,75.1
+2023-24,ambos,Andalucía,15,70.9
+2023-24,ambos,Aragón,8,91.5
+2023-24,ambos,Aragón,10,88.3
+2023-24,ambos,Aragón,12,84.8
+2023-24,ambos,Aragón,14,71.7
+2023-24,ambos,Aragón,15,70.2
+2023-24,ambos,"Asturias, Principado de",8,97.1
+2023-24,ambos,"Asturias, Principado de",10,95.5
+2023-24,ambos,"Asturias, Principado de",12,93.1
+2023-24,ambos,"Asturias, Principado de",14,83.9
+2023-24,ambos,"Asturias, Principado de",15,80.5
+2023-24,ambos,"Balears, Illes",8,95.9
+2023-24,ambos,"Balears, Illes",10,93.9
+2023-24,ambos,"Balears, Illes",12,89.9
+2023-24,ambos,"Balears, Illes",14,76.5
+2023-24,ambos,"Balears, Illes",15,73.0
+2023-24,ambos,Canarias,8,95.7
+2023-24,ambos,Canarias,10,93.6
+2023-24,ambos,Canarias,12,90.3
+2023-24,ambos,Canarias,14,77.7
+2023-24,ambos,Canarias,15,73.3
+2023-24,ambos,Cantabria,8,95.7
+2023-24,ambos,Cantabria,10,93.2
+2023-24,ambos,Cantabria,12,90.5
+2023-24,ambos,Cantabria,14,82.2
+2023-24,ambos,Cantabria,15,80.0
+2023-24,ambos,Castilla y León,8,93.1
+2023-24,ambos,Castilla y León,10,89.7
+2023-24,ambos,Castilla y León,12,86.4
+2023-24,ambos,Castilla y León,14,76.7
+2023-24,ambos,Castilla y León,15,74.1
+2023-24,ambos,Castilla-La Mancha,8,93.5
+2023-24,ambos,Castilla-La Mancha,10,89.8
+2023-24,ambos,Castilla-La Mancha,12,86.2
+2023-24,ambos,Castilla-La Mancha,14,72.5
+2023-24,ambos,Castilla-La Mancha,15,69.9
+2023-24,ambos,Cataluña,8,98.3
+2023-24,ambos,Cataluña,10,97.1
+2023-24,ambos,Cataluña,12,95.8
+2023-24,ambos,Cataluña,14,91.9
+2023-24,ambos,Cataluña,15,88.9
+2023-24,ambos,Ceuta,8,92.2
+2023-24,ambos,Ceuta,10,88.6
+2023-24,ambos,Ceuta,12,82.9
+2023-24,ambos,Ceuta,14,63.4
+2023-24,ambos,Ceuta,15,62.9
+2023-24,ambos,Comunitat Valenciana,8,95.9
+2023-24,ambos,Comunitat Valenciana,10,93.1
+2023-24,ambos,Comunitat Valenciana,12,89.3
+2023-24,ambos,Comunitat Valenciana,14,74.5
+2023-24,ambos,Comunitat Valenciana,15,72.0
+2023-24,ambos,España,8,95.2
+2023-24,ambos,España,10,92.3
+2023-24,ambos,España,12,89.6
+2023-24,ambos,España,14,78.8
+2023-24,ambos,España,15,75.7
+2023-24,ambos,Extremadura,8,93.9
+2023-24,ambos,Extremadura,10,90.9
+2023-24,ambos,Extremadura,12,87.6
+2023-24,ambos,Extremadura,14,77.1
+2023-24,ambos,Extremadura,15,76.2
+2023-24,ambos,Galicia,8,95.6
+2023-24,ambos,Galicia,10,92.8
+2023-24,ambos,Galicia,12,90.8
+2023-24,ambos,Galicia,14,79.3
+2023-24,ambos,Galicia,15,77.5
+2023-24,ambos,"Madrid, Comunidad de",8,94.4
+2023-24,ambos,"Madrid, Comunidad de",10,90.6
+2023-24,ambos,"Madrid, Comunidad de",12,87.7
+2023-24,ambos,"Madrid, Comunidad de",14,77.4
+2023-24,ambos,"Madrid, Comunidad de",15,73.1
+2023-24,ambos,Melilla,8,95.3
+2023-24,ambos,Melilla,10,89.9
+2023-24,ambos,Melilla,12,84.7
+2023-24,ambos,Melilla,14,66.3
+2023-24,ambos,Melilla,15,62.1
+2023-24,ambos,"Murcia, Región de",8,93.7
+2023-24,ambos,"Murcia, Región de",10,89.8
+2023-24,ambos,"Murcia, Región de",12,85.5
+2023-24,ambos,"Murcia, Región de",14,72.4
+2023-24,ambos,"Murcia, Región de",15,69.0
+2023-24,ambos,"Navarra, Comunidad Foral de",8,94.2
+2023-24,ambos,"Navarra, Comunidad Foral de",10,89.2
+2023-24,ambos,"Navarra, Comunidad Foral de",12,85.8
+2023-24,ambos,"Navarra, Comunidad Foral de",14,77.6
+2023-24,ambos,"Navarra, Comunidad Foral de",15,76.9
+2023-24,ambos,País Vasco,8,94.5
+2023-24,ambos,País Vasco,10,91.9
+2023-24,ambos,País Vasco,12,89.0
+2023-24,ambos,País Vasco,14,81.2
+2023-24,ambos,País Vasco,15,80.3
+2023-24,ambos,"Rioja, La",8,94.2
+2023-24,ambos,"Rioja, La",10,90.2
+2023-24,ambos,"Rioja, La",12,86.9
+2023-24,ambos,"Rioja, La",14,73.4
+2023-24,ambos,"Rioja, La",15,74.4
+2023-24,hombres,Andalucía,8,93.5
+2023-24,hombres,Andalucía,10,90.1
+2023-24,hombres,Andalucía,12,87.1
+2023-24,hombres,Andalucía,14,71.2
+2023-24,hombres,Andalucía,15,67.5
+2023-24,hombres,Aragón,8,91.1
+2023-24,hombres,Aragón,10,87.4
+2023-24,hombres,Aragón,12,83.5
+2023-24,hombres,Aragón,14,67.9
+2023-24,hombres,Aragón,15,66.9
+2023-24,hombres,"Asturias, Principado de",8,96.7
+2023-24,hombres,"Asturias, Principado de",10,95.1
+2023-24,hombres,"Asturias, Principado de",12,92.4
+2023-24,hombres,"Asturias, Principado de",14,81.4
+2023-24,hombres,"Asturias, Principado de",15,78.7
+2023-24,hombres,"Balears, Illes",8,95.8
+2023-24,hombres,"Balears, Illes",10,93.0
+2023-24,hombres,"Balears, Illes",12,88.9
+2023-24,hombres,"Balears, Illes",14,72.6
+2023-24,hombres,"Balears, Illes",15,69.7
+2023-24,hombres,Canarias,8,95.2
+2023-24,hombres,Canarias,10,93.0
+2023-24,hombres,Canarias,12,89.0
+2023-24,hombres,Canarias,14,74.2
+2023-24,hombres,Canarias,15,69.5
+2023-24,hombres,Cantabria,8,94.9
+2023-24,hombres,Cantabria,10,92.5
+2023-24,hombres,Cantabria,12,89.5
+2023-24,hombres,Cantabria,14,78.7
+2023-24,hombres,Cantabria,15,77.8
+2023-24,hombres,Castilla y León,8,92.2
+2023-24,hombres,Castilla y León,10,88.9
+2023-24,hombres,Castilla y León,12,84.8
+2023-24,hombres,Castilla y León,14,73.2
+2023-24,hombres,Castilla y León,15,71.0
+2023-24,hombres,Castilla-La Mancha,8,93.0
+2023-24,hombres,Castilla-La Mancha,10,88.5
+2023-24,hombres,Castilla-La Mancha,12,84.3
+2023-24,hombres,Castilla-La Mancha,14,68.5
+2023-24,hombres,Castilla-La Mancha,15,67.1
+2023-24,hombres,Cataluña,8,98.0
+2023-24,hombres,Cataluña,10,96.7
+2023-24,hombres,Cataluña,12,95.1
+2023-24,hombres,Cataluña,14,90.3
+2023-24,hombres,Cataluña,15,86.6
+2023-24,hombres,Ceuta,8,90.5
+2023-24,hombres,Ceuta,10,86.6
+2023-24,hombres,Ceuta,12,80.0
+2023-24,hombres,Ceuta,14,58.9
+2023-24,hombres,Ceuta,15,61.5
+2023-24,hombres,Comunitat Valenciana,8,95.4
+2023-24,hombres,Comunitat Valenciana,10,92.3
+2023-24,hombres,Comunitat Valenciana,12,88.0
+2023-24,hombres,Comunitat Valenciana,14,70.1
+2023-24,hombres,Comunitat Valenciana,15,68.1
+2023-24,hombres,España,8,94.7
+2023-24,hombres,España,10,91.5
+2023-24,hombres,España,12,88.3
+2023-24,hombres,España,14,75.6
+2023-24,hombres,España,15,72.6
+2023-24,hombres,Extremadura,8,93.4
+2023-24,hombres,Extremadura,10,89.5
+2023-24,hombres,Extremadura,12,86.6
+2023-24,hombres,Extremadura,14,74.1
+2023-24,hombres,Extremadura,15,73.6
+2023-24,hombres,Galicia,8,95.0
+2023-24,hombres,Galicia,10,91.7
+2023-24,hombres,Galicia,12,89.4
+2023-24,hombres,Galicia,14,76.1
+2023-24,hombres,Galicia,15,74.4
+2023-24,hombres,"Madrid, Comunidad de",8,93.9
+2023-24,hombres,"Madrid, Comunidad de",10,89.9
+2023-24,hombres,"Madrid, Comunidad de",12,86.4
+2023-24,hombres,"Madrid, Comunidad de",14,74.8
+2023-24,hombres,"Madrid, Comunidad de",15,70.2
+2023-24,hombres,Melilla,8,94.7
+2023-24,hombres,Melilla,10,89.7
+2023-24,hombres,Melilla,12,82.9
+2023-24,hombres,Melilla,14,61.4
+2023-24,hombres,Melilla,15,57.9
+2023-24,hombres,"Murcia, Región de",8,93.1
+2023-24,hombres,"Murcia, Región de",10,89.1
+2023-24,hombres,"Murcia, Región de",12,84.2
+2023-24,hombres,"Murcia, Región de",14,69.2
+2023-24,hombres,"Murcia, Región de",15,65.8
+2023-24,hombres,"Navarra, Comunidad Foral de",8,94.1
+2023-24,hombres,"Navarra, Comunidad Foral de",10,88.0
+2023-24,hombres,"Navarra, Comunidad Foral de",12,84.4
+2023-24,hombres,"Navarra, Comunidad Foral de",14,75.1
+2023-24,hombres,"Navarra, Comunidad Foral de",15,74.2
+2023-24,hombres,País Vasco,8,94.0
+2023-24,hombres,País Vasco,10,91.1
+2023-24,hombres,País Vasco,12,87.6
+2023-24,hombres,País Vasco,14,77.5
+2023-24,hombres,País Vasco,15,77.1
+2023-24,hombres,"Rioja, La",8,93.1
+2023-24,hombres,"Rioja, La",10,89.2
+2023-24,hombres,"Rioja, La",12,85.2
+2023-24,hombres,"Rioja, La",14,70.8
+2023-24,hombres,"Rioja, La",15,71.5
+2023-24,mujeres,Andalucía,8,94.8
+2023-24,mujeres,Andalucía,10,92.3
+2023-24,mujeres,Andalucía,12,90.2
+2023-24,mujeres,Andalucía,14,79.1
+2023-24,mujeres,Andalucía,15,74.5
+2023-24,mujeres,Aragón,8,92.0
+2023-24,mujeres,Aragón,10,89.3
+2023-24,mujeres,Aragón,12,86.3
+2023-24,mujeres,Aragón,14,75.8
+2023-24,mujeres,Aragón,15,73.8
+2023-24,mujeres,"Asturias, Principado de",8,97.6
+2023-24,mujeres,"Asturias, Principado de",10,95.9
+2023-24,mujeres,"Asturias, Principado de",12,93.9
+2023-24,mujeres,"Asturias, Principado de",14,86.5
+2023-24,mujeres,"Asturias, Principado de",15,82.4
+2023-24,mujeres,"Balears, Illes",8,96.1
+2023-24,mujeres,"Balears, Illes",10,94.8
+2023-24,mujeres,"Balears, Illes",12,91.0
+2023-24,mujeres,"Balears, Illes",14,80.8
+2023-24,mujeres,"Balears, Illes",15,76.8
+2023-24,mujeres,Canarias,8,96.1
+2023-24,mujeres,Canarias,10,94.2
+2023-24,mujeres,Canarias,12,91.7
+2023-24,mujeres,Canarias,14,81.4
+2023-24,mujeres,Canarias,15,77.4
+2023-24,mujeres,Cantabria,8,96.5
+2023-24,mujeres,Cantabria,10,93.9
+2023-24,mujeres,Cantabria,12,91.5
+2023-24,mujeres,Cantabria,14,85.8
+2023-24,mujeres,Cantabria,15,82.2
+2023-24,mujeres,Castilla y León,8,94.0
+2023-24,mujeres,Castilla y León,10,90.5
+2023-24,mujeres,Castilla y León,12,88.1
+2023-24,mujeres,Castilla y León,14,80.5
+2023-24,mujeres,Castilla y León,15,77.4
+2023-24,mujeres,Castilla-La Mancha,8,94.0
+2023-24,mujeres,Castilla-La Mancha,10,91.0
+2023-24,mujeres,Castilla-La Mancha,12,88.1
+2023-24,mujeres,Castilla-La Mancha,14,76.8
+2023-24,mujeres,Castilla-La Mancha,15,72.9
+2023-24,mujeres,Cataluña,8,98.6
+2023-24,mujeres,Cataluña,10,97.5
+2023-24,mujeres,Cataluña,12,96.4
+2023-24,mujeres,Cataluña,14,93.5
+2023-24,mujeres,Cataluña,15,91.3
+2023-24,mujeres,Ceuta,8,94.2
+2023-24,mujeres,Ceuta,10,90.7
+2023-24,mujeres,Ceuta,12,86.1
+2023-24,mujeres,Ceuta,14,68.4
+2023-24,mujeres,Ceuta,15,64.3
+2023-24,mujeres,Comunitat Valenciana,8,96.4
+2023-24,mujeres,Comunitat Valenciana,10,94.0
+2023-24,mujeres,Comunitat Valenciana,12,90.7
+2023-24,mujeres,Comunitat Valenciana,14,79.2
+2023-24,mujeres,Comunitat Valenciana,15,76.2
+2023-24,mujeres,España,8,95.7
+2023-24,mujeres,España,10,93.2
+2023-24,mujeres,España,12,90.9
+2023-24,mujeres,España,14,82.2
+2023-24,mujeres,España,15,79.0
+2023-24,mujeres,Extremadura,8,94.4
+2023-24,mujeres,Extremadura,10,92.2
+2023-24,mujeres,Extremadura,12,88.7
+2023-24,mujeres,Extremadura,14,80.5
+2023-24,mujeres,Extremadura,15,78.9
+2023-24,mujeres,Galicia,8,96.2
+2023-24,mujeres,Galicia,10,94.0
+2023-24,mujeres,Galicia,12,92.3
+2023-24,mujeres,Galicia,14,82.7
+2023-24,mujeres,Galicia,15,80.8
+2023-24,mujeres,"Madrid, Comunidad de",8,95.0
+2023-24,mujeres,"Madrid, Comunidad de",10,91.3
+2023-24,mujeres,"Madrid, Comunidad de",12,89.1
+2023-24,mujeres,"Madrid, Comunidad de",14,80.2
+2023-24,mujeres,"Madrid, Comunidad de",15,76.1
+2023-24,mujeres,Melilla,8,96.0
+2023-24,mujeres,Melilla,10,90.1
+2023-24,mujeres,Melilla,12,86.7
+2023-24,mujeres,Melilla,14,71.7
+2023-24,mujeres,Melilla,15,66.6
+2023-24,mujeres,"Murcia, Región de",8,94.4
+2023-24,mujeres,"Murcia, Región de",10,90.6
+2023-24,mujeres,"Murcia, Región de",12,87.0
+2023-24,mujeres,"Murcia, Región de",14,76.0
+2023-24,mujeres,"Murcia, Región de",15,72.5
+2023-24,mujeres,"Navarra, Comunidad Foral de",8,94.3
+2023-24,mujeres,"Navarra, Comunidad Foral de",10,90.4
+2023-24,mujeres,"Navarra, Comunidad Foral de",12,87.1
+2023-24,mujeres,"Navarra, Comunidad Foral de",14,80.2
+2023-24,mujeres,"Navarra, Comunidad Foral de",15,79.7
+2023-24,mujeres,País Vasco,8,95.1
+2023-24,mujeres,País Vasco,10,92.6
+2023-24,mujeres,País Vasco,12,90.5
+2023-24,mujeres,País Vasco,14,85.1
+2023-24,mujeres,País Vasco,15,83.8
+2023-24,mujeres,"Rioja, La",8,95.3
+2023-24,mujeres,"Rioja, La",10,91.2
+2023-24,mujeres,"Rioja, La",12,88.7
+2023-24,mujeres,"Rioja, La",14,76.1
+2023-24,mujeres,"Rioja, La",15,77.4
