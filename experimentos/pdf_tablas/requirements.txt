@@ -1,0 +1,6 @@
+markitdown[pdf]==0.1.10
+pdfplumber==0.11.11
+pymupdf4llm==2.3
+pypdfium2
+reportlab
+llama-cpp-python==0.3.38

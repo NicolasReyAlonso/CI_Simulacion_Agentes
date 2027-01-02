@@ -1,0 +1,27 @@
+{
+ "markitdown": {
+  "segundos": 1.6116175651550293,
+  "paginas": 15,
+  "fallos": []
+ },
+ "pdftotext": {
+  "segundos": 0.19422602653503418,
+  "paginas": 15,
+  "fallos": []
+ },
+ "pymupdf4llm": {
+  "segundos": 6.6344780921936035,
+  "paginas": 15,
+  "fallos": []
+ },
+ "pdfplumber": {
+  "segundos": 1.3210341930389404,
+  "paginas": 15,
+  "fallos": []
+ },
+ "registros": {
+  "segundos": 1.5135421752929688,
+  "paginas": 15,
+  "fallos": []
+ }
+}
