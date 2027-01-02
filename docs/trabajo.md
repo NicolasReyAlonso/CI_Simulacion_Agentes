@@ -13,15 +13,15 @@ uno de cada diez alumnos y ellos ganan en unos contenidos buena parte de lo que 
 
 | Apartado | Qué cuenta | De dónde sale | Peso |
 |---|---|---|---|
-| 1. Introducción | Los indicadores mejoran y PISA baja. Por qué estudiar una sola norma | [Indicadores](indicadores_criticos.md), [objetivo](objetivo.md) | 10 % |
-| 2. Estado del arte | Agentes en educación. Qué se sabe de repetir curso | [Estudios](pasar_o_repetir.md#qué-dicen-los-estudios) | 15 % |
+| 1. Introducción | Los indicadores mejoran y PISA baja. Por qué estudiar una sola norma | **[Borrador escrito](trabajo/1_introduccion.md)** | 10 % |
+| 2. Estado del arte | Agentes en educación. Qué se sabe de repetir curso | **[Borrador escrito](trabajo/2_estado_del_arte.md)** | 15 % |
 | 3. La norma | Qué cambia de la LOMCE a la LOMLOE, con datos | **[Borrador escrito](trabajo/3_norma.md)** | 10 % |
 | **4. Los agentes** | Autonomía, reactividad, proactividad y capacidad social. Arquitectura híbrida y aprendizaje | **[Borrador escrito](trabajo/4_agentes.md)** | **30 %** |
-| 5. Resultados | Efecto en la media, en los afectados y en el resto. Con y sin iniciativa | [Resultado](pasar_o_repetir.md#resultado) | 10 % |
-| 6. Validación | En qué acierta y en qué falla frente a PISA | [Comparación](pasar_o_repetir.md#se-parece-a-la-realidad) | 10 % |
-| 7. Discusión y límites | Qué no se puede concluir. Por qué el modelo no reproduce el dato de Brasil | [Límites](pasar_o_repetir.md#límites) | 10 % |
-| 8. Conclusiones y continuación | Predicción de PIRLS 2026 y trabajo para la ponencia | [Diario](diario.md) | 5 % |
-| Anexos | Declaración de uso de IA y enlace al código | Este repositorio | — |
+| 5. Resultados | Efecto en la media, en los afectados y en el resto. Con y sin iniciativa | **[Borrador escrito](trabajo/5_resultados.md)** | 10 % |
+| 6. Validación | En qué acierta y en qué falla frente a PISA | **[Borrador escrito](trabajo/6_validacion.md)** | 10 % |
+| 7. Discusión y límites | Qué no se puede concluir. Por qué el modelo no reproduce el dato de Brasil | **[Borrador escrito](trabajo/7_discusion.md)** | 10 % |
+| 8. Conclusiones y continuación | Predicción de PIRLS 2026 y trabajo para la ponencia | **[Borrador escrito](trabajo/8_conclusiones.md)** | 5 % |
+| Anexos | Declaración de uso de IA y enlace al código | **[Borrador escrito](trabajo/10_anexos.md)** | — |
 
 ## Lo que pide la asignatura
 
@@ -38,13 +38,7 @@ La [guía docente de 2022/23](https://www2.ulpgc.es/aplicaciones/proyectosdocent
 - Bibliografía básica que conviene citar: Russell y Norvig, *Artificial Intelligence: A Modern Approach*; Nilsson,
   *Artificial Intelligence: A New Synthesis*; Mas, *Agentes software y sistemas multiagente*.
 
-### Declaración de uso de IA (borrador)
-
-> En este trabajo se ha usado Claude, de Anthropic, a través de Claude Code. Ha ayudado a buscar bibliografía, a programar el
-> modelo y los análisis, y a redactar borradores. El tema, el enfoque y las decisiones sobre el alcance son del autor, que ha
-> revisado el resultado y responde de él.
-
-Hay que ajustarla a lo que sea verdad el día de la entrega, sobre todo la parte de la revisión.
+La declaración de uso de IA está en el [anexo A](trabajo/10_anexos.md).
 
 ## Lo que el trabajo no puede afirmar
 
@@ -54,8 +48,4 @@ Hay que ajustarla a lo que sea verdad el día de la entrega, sobre todo la parte
 
 ## Antes de entregar
 
-- [ ] Requisitos: extensión, formato y plantilla.
-- [ ] Ajustar la declaración de uso de IA.
-- [ ] Leer los originales de las cifras con asterisco que se citen.
-- [ ] Escribir la predicción de PIRLS 2026.
-- [ ] Congelar el código.
+Todo está en la [lista de revisión](trabajo/REVISION.md).

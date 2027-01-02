@@ -4,7 +4,7 @@ Simulación con agentes para evaluar leyes educativas y metodologías con base c
 Proyecto universitario, sin fines comerciales.
 
 **Empieza por el [diario del proyecto](docs/diario.md):** qué se ha hecho, qué se ha decidido y qué falta. El trabajo que se
-entrega sigue este [índice](docs/trabajo.md), y su centro son [los agentes](docs/trabajo/4_agentes.md).
+entrega está en [Word](docs/trabajo/trabajo.docx) y [PDF](docs/trabajo/trabajo.pdf), con su [lista de revisión](docs/trabajo/REVISION.md).
 
 - [Modelo causal y parámetros](docs/modelo_causal.md): qué influye en el aprendizaje, cuánto y con qué evidencia.
 - [Validación](docs/validacion.md): con qué datos reales se compara la simulación y cómo se mide el error.

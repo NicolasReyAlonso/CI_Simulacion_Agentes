@@ -41,6 +41,8 @@ comprobarlo con datos reales. Trabajo universitario, en Python, sin fines comerc
     eso, no el código.
 12. **[Borrador del apartado 4, «Los agentes»](trabajo/4_agentes.md).** Primer apartado escrito. Pendiente de revisión.
 13. **[Borrador del apartado 3, «La norma»](trabajo/3_norma.md).** Con las tres versiones de la regla y una figura.
+14. **Trabajo completo en borrador**, en [Word](trabajo/trabajo.docx) y [PDF](trabajo/trabajo.pdf), con la [lista de lo que hay que revisar](trabajo/REVISION.md).
+15. **[Pronóstico de PIRLS 2026](trabajo/8_conclusiones.md):** 521 puntos, entre 501 y 541. Es estadístico; no sale de los agentes.
 
 ## Qué se ha aprendido
 
@@ -82,9 +84,9 @@ El trabajo se entrega **antes del 5 de enero de 2027**. El alcance está confirm
 | Días | Qué |
 |---|---|
 | 28–29 de diciembre | Pregunta e índice: **hecho**. Falta revisar los requisitos de la asignatura |
-| 30–31 de diciembre | Hogar, motivación, cansancio y comparación con PISA: **hecho**. Falta la predicción de PIRLS 2026 |
-| 1–2 de enero | Escribir: **apartados 3 y 4 en borrador**. Leer los originales de las cifras con asterisco que se vayan a citar |
-| 3 de enero | Congelar el código y la predicción de PIRLS 2026 |
+| 30–31 de diciembre | Hogar, motivación, cansancio y comparación con PISA: **hecho**, y también el pronóstico de PIRLS 2026 |
+| 1–2 de enero | Escribir: **todo en borrador**. Leer los originales de las cifras con asterisco que se vayan a citar |
+| 3 de enero | Revisar con la [lista](trabajo/REVISION.md) y congelar el código |
 | 4 de enero | Revisar y entregar |
 
 **Entra en el trabajo:** la regla de pasar de curso como caso de estudio, su validación con datos ya publicados y

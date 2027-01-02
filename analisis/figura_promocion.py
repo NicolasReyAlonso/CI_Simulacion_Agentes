@@ -65,7 +65,7 @@ def dibujar(datos):
     ax.tick_params(length=0, colors=GRIS, pad=7)
     for lado in ax.spines.values():
         lado.set_visible(False)
-    fig.subplots_adjust(left=0.08, right=0.76, top=0.97, bottom=0.11)
+    fig.subplots_adjust(left=0.08, right=0.745, top=0.97, bottom=0.11)
     fig.savefig(RAIZ / "docs" / "trabajo" / "figuras" / "promocion.png", dpi=220)
 
 
