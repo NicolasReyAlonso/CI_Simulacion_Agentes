@@ -26,19 +26,18 @@ El trabajo está en [Word](trabajo.docx) y en [PDF](trabajo.pdf). Lo resaltado e
 
 ## 4. Fuentes que hay que abrir
 
-Solo se han visto en resúmenes de un buscador. Si no puedes leer una, quita la cita y la frase que se apoya en ella.
+Solo se han visto en resúmenes de un buscador: esas webs no me dejan descargarlas, pero deberían abrirse en tu navegador. Si no puedes leer una, quita la cita y la frase que se apoya en ella.
 
 | Fuente | Dónde se cita | Qué comprobar |
 |---|---|---|
-| [Wooldridge y Jennings (1995)](https://www.cs.ox.ac.uk/people/michael.wooldridge/pubs/ker95/ker95-html.html) | 2.1 | Las cuatro propiedades |
 | [Koppensteiner (2014)](https://www.le.ac.uk/economics/research/RePEc/lec/leecon/dp11-52a.pdf) | 2.3, 4.10, 5.2, 6.3 | El efecto de 0,067 DT en Matemáticas. **Es el más importante** |
 | [León y Martínez-Abad (2025)](https://accedacris.ulpgc.es/handle/10553/136834) | 2.3 | Que quien repite rinde menos que alumnos parecidos. Está en el repositorio de la ULPGC |
-| [Paz (2025)](https://arxiv.org/abs/2511.17182) | 2.2 | Que la promoción directa aumenta el abandono |
 | [Goos et al. (2021)](https://repositorio.ispa.pt/entities/publication/31d22d9c-bbb4-4f28-b784-b372eab12179) | 2.3 | El efecto medio nulo en 84 estudios |
 | [Battistin y Schizzerotto (2019)](https://qmro.qmul.ac.uk/xmlui/handle/123456789/40944) | 2.3 | El resultado distinto por vías |
 | [Neal y Schanzenbach (2010)](https://www.nber.org/papers/w13293) | 4.9 | Que mejoran quienes están cerca del corte |
 
-Del resto se ha consultado el original, aunque no siempre entero.
+Del resto se ha consultado el original, aunque no siempre entero. En el 4.7, la nota que pide leer Wooldridge y Jennings ya
+está resuelta: el original confirma las cuatro propiedades (sección 1.1.1).
 
 ## 5. Últimos pasos
 

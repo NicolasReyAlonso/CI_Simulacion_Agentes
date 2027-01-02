@@ -5,7 +5,8 @@
 ## 2.1. Agentes inteligentes
 
 Wooldridge y Jennings (1995) proponen cuatro propiedades para hablar de agente en sentido amplio: **autonomía**, **capacidad social**, **reactividad** y **proactividad**. La última es la que distingue a un agente que
-solo responde a su entorno de otro que toma la iniciativa para alcanzar sus objetivos. Estas cuatro propiedades ordenan el diseño del apartado 4.
+solo responde a su entorno de otro que toma la iniciativa para alcanzar sus objetivos. Los autores hablan también de un sentido más fuerte, en el que el
+agente se describe con conceptos propios de las personas, como el conocimiento, las creencias o las intenciones. Los agentes del apartado 4 cumplen las cuatro propiedades y usan además creencias e intenciones.
 
 Para decidir, los agentes pueden seguir arquitecturas muy distintas. Balke y Gilbert (2014) comparan catorce, desde reglas sencillas hasta modelos cognitivos. Entre ellas están las dos que se usan aquí como referencia: BDI, que
 representa creencias, deseos e intenciones, y PECS, que añade el estado físico y el emocional.
@@ -16,8 +17,9 @@ representa creencias, deseos e intenciones, y PECS, que añade el estado físico
 según la nota media de cada grupo. Su modelo se equivoca más que el estadístico (3,04 puntos sobre 40, frente a 1,88), pero propone un mecanismo. Es el antecedente más cercano en la forma de
 representar la atención limitada del docente.
 
-**Agentes y reglas académicas.** Paz (2025) simula con agentes la promoción directa en estudios de ingeniería. En su modelo, pasar de curso sin condiciones aumenta el abandono, y un apoyo con plazas limitadas reduce
-ese efecto. Es lo más próximo a este trabajo, aunque trata de la universidad y mide abandono, no aprendizaje.
+**Agentes y reglas académicas.** Paz (2025) simula con agentes las normas de un plan de estudios de ingeniería, con datos de 1.343 estudiantes. Compara un sistema en el que se pueden acumular exámenes pendientes con otro que obliga a
+superar cada asignatura en su momento. El segundo elimina las pendientes, pero aumenta el abandono, y un refuerzo con plazas limitadas reduce parte de ese efecto. Es lo más próximo a este trabajo: también estudia
+qué pasa cuando se permite o no avanzar con materias pendientes. Se diferencia en que trata de la universidad y se centra en el abandono, no en el aprendizaje.
 
 **Agentes con modelos de lenguaje.** AgentSchool (Ye et al., 2026) simula alumnos y docentes con grandes modelos de lenguaje (LLM) y deja el estudio de políticas educativas como extensión futura. Estos modelos tienen dos problemas para un trabajo como este:
 
