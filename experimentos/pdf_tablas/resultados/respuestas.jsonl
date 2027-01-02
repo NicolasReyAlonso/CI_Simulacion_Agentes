@@ -258,3 +258,7 @@
 {"condicion": "vision", "caso": "sin_bordes", "n": 2, "pregunta": "¿Cuánto tiene Ciencias Clínicas en Viajes?", "esperado": "71.147,14", "respuesta": "71.147,14", "tokens_entrada": 1228, "segundos": 110.6}
 {"condicion": "vision", "caso": "sin_bordes", "n": 3, "pregunta": "¿Cuánto tiene Economía Aplicada en Equipos?", "esperado": "NO CONSTA", "respuesta": "127.426,73", "tokens_entrada": 1228, "segundos": 110.5}
 {"condicion": "vision", "caso": "sin_bordes", "n": 4, "pregunta": "¿Cuál es el total de Química?", "esperado": "61.097,95", "respuesta": "61.097,95", "tokens_entrada": 1226, "segundos": 138.7}
+{"condicion": "vision", "caso": "sin_bordes", "n": 5, "pregunta": "¿Cuánto tiene Física en Viajes?", "esperado": "6.953,08", "respuesta": "6.953,08", "tokens_entrada": 1226, "segundos": 114.3}
+{"condicion": "vision", "caso": "multilinea", "n": 0, "pregunta": "¿Cuál es el plazo del procedimiento PR-04? Responde con el número de días.", "esperado": "15", "respuesta": "15", "tokens_entrada": 1238, "segundos": 107.9}
+{"condicion": "vision", "caso": "multilinea", "n": 1, "pregunta": "¿Qué órgano resuelve la Devolución de precios públicos?", "esperado": "Gerencia", "respuesta": "Gerencia", "tokens_entrada": 1230, "segundos": 116.0}
+{"condicion": "vision", "caso": "multilinea", "n": 2, "pregunta": "¿Qué código tiene el procedimiento que exige informes de dos expertos externos?", "esperado": "PR-06", "respuesta": "PR-06", "tokens_entrada": 1232, "segundos": 110.1}
