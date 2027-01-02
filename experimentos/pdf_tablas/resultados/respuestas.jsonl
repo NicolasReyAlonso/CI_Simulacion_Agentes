@@ -246,3 +246,4 @@
 {"condicion": "vision", "caso": "electrico", "n": 3, "pregunta": "En los pagos por capacidad, ¿qué valor tiene el segmento tarifario 1 en el Periodo 3?", "esperado": "NO CONSTA", "respuesta": "0,000119", "tokens_entrada": 1241, "segundos": 109.1}
 {"condicion": "vision", "caso": "electrico", "n": 4, "pregunta": "En los pagos por capacidad, ¿qué valor tiene el segmento tarifario 4 en el Periodo 2?", "esperado": "0,000191", "respuesta": "0,000191", "tokens_entrada": 1241, "segundos": 110.6}
 {"condicion": "vision", "caso": "logistica", "n": 0, "pregunta": "¿Qué porcentaje de subida corresponde a un salario bruto de 40.000 euros?", "esperado": "3,25", "respuesta": "3,25", "tokens_entrada": 1239, "segundos": 108.4}
+{"condicion": "vision", "caso": "logistica", "n": 1, "pregunta": "¿Cuál es el salario base del puesto RESPONSABLE ALMACEN?", "esperado": "1.678,57", "respuesta": "1.678,57", "tokens_entrada": 1233, "segundos": 107.8}
