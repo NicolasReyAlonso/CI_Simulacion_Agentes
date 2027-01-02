@@ -262,3 +262,4 @@
 {"condicion": "vision", "caso": "multilinea", "n": 0, "pregunta": "¿Cuál es el plazo del procedimiento PR-04? Responde con el número de días.", "esperado": "15", "respuesta": "15", "tokens_entrada": 1238, "segundos": 107.9}
 {"condicion": "vision", "caso": "multilinea", "n": 1, "pregunta": "¿Qué órgano resuelve la Devolución de precios públicos?", "esperado": "Gerencia", "respuesta": "Gerencia", "tokens_entrada": 1230, "segundos": 116.0}
 {"condicion": "vision", "caso": "multilinea", "n": 2, "pregunta": "¿Qué código tiene el procedimiento que exige informes de dos expertos externos?", "esperado": "PR-06", "respuesta": "PR-06", "tokens_entrada": 1232, "segundos": 110.1}
+{"condicion": "vision", "caso": "dos_columnas", "n": 0, "pregunta": "¿Cuál es la nota de corte de 3.º Grado?", "esperado": "9,324", "respuesta": "9,324", "tokens_entrada": 1233, "segundos": 105.7}
